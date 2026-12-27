@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-tv-provider-archive"
-version = "0.1.0a1"
+version = "0.1.0a5"
 description = "Old television for ovos-skill-tv, from the Internet Archive: cartoons, space, trains, silent comedy and the first films ever made. Chosen by hand and free to show."
 readme = "README.md"
 license = {text = "Apache-2.0"}
