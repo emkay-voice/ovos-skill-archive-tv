@@ -16,6 +16,7 @@ This is an alpha.
 - "Turn on the subtitles", "subtitles off"
 - "Only show films in my language", "show films in all languages"
 - "Stop"
+- "Play A Is for Atom", "play the film Big Buck Bunny" – one film from the start ([below](#one-film-again))
 
 ## The channels
 
@@ -100,6 +101,20 @@ wrote about its licence is not checked. So this skill never searches the archive
 
 Archive TV is not made by or connected with the Internet Archive. It is a library that lives on
 [donations](https://archive.org/donate).
+
+## One film again
+
+A channel is television: you see what is on. To see a film you remember once more, ask for it by name: "play Big
+Buck Bunny". It then plays from the start in OVOS' own media player (OCP), where pause and stop work as with everything
+else. The names are in [docs/films.md](docs/films.md) and on the card before each film. The films you added yourself can be asked for too.
+
+It is the same hand-picked films, not a search of the whole archive. For that kind of thing there are other media
+providers for OCP. Two things are different from the channels: there are no subtitles, and films shown without sound
+(the silent ones, mostly) can't be asked for, since the music put on them later isn't free and the media player can't
+leave it out.
+
+The skill brings a MediaProvider (`provider.py`) for this. OCP loads it by itself; to turn it off, set
+`"media_providers": {"archive-tv": {"enabled": false}}` in `mycroft.conf`.
 
 ## Films of your own
 
