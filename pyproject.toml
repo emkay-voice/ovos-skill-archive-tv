@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-archive-tv"
-version = "0.1.0a2"
+version = "0.1.0a3"
 description = "Old television with channels, from the Internet Archive: cartoons, space, trains, silent comedy and the first films ever made – chosen by hand, free to show, and the same on every device at the same time. Made for Emkay, works on any OpenVoiceOS."
 readme = "README.md"
 license = {text = "Apache-2.0"}
@@ -27,7 +27,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-test = ["pytest"]
+test = ["pytest", "ovos-plugin-manager>=2.8.0a1", "mediavocab>=1.0.0"]
 
 [project.urls]
 Homepage = "https://github.com/emkay-voice/ovos-skill-archive-tv"
@@ -37,6 +37,9 @@ Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-archive-tv/main
 
 [project.entry-points."opm.skill"]
 "ovos-skill-archive-tv.emkay-voice" = "ovos_skill_archive_tv:ArchiveTVSkill"
+
+[project.entry-points."opm.media.provider"]
+archive-tv = "ovos_skill_archive_tv.provider:ArchiveTVProvider"
 
 [tool.setuptools]
 packages = ["ovos_skill_archive_tv"]
