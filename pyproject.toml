@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-archive-tv"
-version = "0.1.0a3"
+version = "0.1.0a4"
 description = "Old television with channels, from the Internet Archive: cartoons, space, trains, silent comedy and the first films ever made – chosen by hand, free to show, and the same on every device at the same time. Made for Emkay, works on any OpenVoiceOS."
 readme = "README.md"
 license = {text = "Apache-2.0"}

@@ -71,6 +71,16 @@ def test_it_steps_aside_and_comes_back(skill, name):
     assert len(skill.pages) == 2 and skill._shown
 
 
+def test_the_sentence_that_turned_it_on_comes_late(skill):
+    """In a browser the skill hears the sentence itself after it has been answered."""
+    late = Message("recognizer_loop:utterance", {"utterances": ["Show the cartoon channel"]})
+    skill.handle_watch(Message("x", {"utterance": "show the cartoon channel", "utterances": ["show the cartoon channel"]}))
+    skill.bus.emit(late)
+    assert skill._shown and skill.released == 0
+    skill.bus.emit(Message("recognizer_loop:utterance", {"utterances": ["what time is it"]}))
+    assert not skill._shown
+
+
 def test_it_waits_while_the_assistant_speaks(skill):
     skill.handle_start(say("show archive tv"))
     skill.bus.emit(Message("recognizer_loop:audio_output_start"))

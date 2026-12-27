@@ -51,6 +51,8 @@ RENEW = 11 * 3600
 OWN = "own"
 #: after someone has spoken, the television comes back when it has been quiet this long (seconds)
 QUIET = 8
+#: seconds in which the sentence that was just answered may still be heard as one
+ANSWERED = 20
 #: what someone talking to the assistant sounds like on the bus
 TALK = ("recognizer_loop:wakeword", "recognizer_loop:record_begin", "recognizer_loop:utterance", "speak")
 LICENCES = {"cc": "Creative Commons", "gov": "Public domain", "life": "Public domain", "us": "Public domain"}
@@ -74,6 +76,7 @@ class ArchiveTVSkill(OVOSSkill):
         self._shown = False                      # ... and on the screen (not stepped aside)
         self._channel = None                     # the channel on, or last on
         self._speaking = False
+        self._answered = ([], 0)
         self._local_only = False
         self._back = None                        # the timer that brings it back
         self._renew = None                       # the timer for a new page
@@ -271,9 +274,23 @@ class ArchiveTVSkill(OVOSSkill):
                 return
             self._put_up()
 
+    def _answering(self, message):
+        """The sentence we are doing something about. Emkay in a browser has
+        one thread, so there we hear it as a sentence only when we are done,
+        and it must not take the television off the screen again."""
+        self._answered = ([u.lower() for u in message.data.get("utterances") or [message.data.get("utterance") or ""]],
+                          time.monotonic() + ANSWERED)
+
+    def _is_answered(self, message):
+        said, until = self._answered
+        self._answered = ([], 0)
+        return time.monotonic() < until and [u.lower() for u in message.data.get("utterances") or []] == said
+
     def handle_talk(self, message):
         if is_name(message.msg_type, "speak") and message.context.get("skill_id") == self.skill_id and self._shown:
             return                                # our own words over our own picture
+        if is_name(message.msg_type, "recognizer_loop:utterance") and self._is_answered(message):
+            return
         self._aside()
 
     def handle_speaking(self, message):
@@ -332,11 +349,13 @@ class ArchiveTVSkill(OVOSSkill):
     @intent_handler("watch.intent")
     def handle_watch(self, message):
         """"Show the cartoon channel"."""
+        self._answering(message)
         self._watch(self._find_channel(message.data.get("utterance")))
 
     @intent_handler("start.intent")
     def handle_start(self, message):
         """"Show Archive TV"."""
+        self._answering(message)
         self._watch()
 
     def _zap(self, step):
@@ -346,10 +365,12 @@ class ArchiveTVSkill(OVOSSkill):
 
     @intent_handler("next.intent")
     def handle_next(self, message):
+        self._answering(message)
         self._zap(1)
 
     @intent_handler("previous.intent")
     def handle_previous(self, message):
+        self._answering(message)
         self._zap(-1)
 
     @intent_handler("whatson.intent")
