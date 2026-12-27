@@ -13,5 +13,16 @@
  "archive_tv.subtitles": "Mostra i sottotitoli",
  "archive_tv.subtitles_hint": "Li fa una macchina, in inglese. Alcuni browser possono tradurli sul dispositivo.",
  "archive_tv.older": "Mostra anche film dai 12 anni circa in su",
- "archive_tv.now": "Ora: {now}"
+ "archive_tv.now": "Ora: {now}",
+ "archive_tv.own": "I miei film",
+ "archive_tv.own_intro": "Aggiungi film e serie tuoi dall'Internet Archive e avranno un canale tutto loro. Che qualcosa sia su archive.org non vuol dire che sia libero: chiunque può caricare video e nessuno controlla la licenza indicata. Le serie e i film famosi sono spesso protetti, per questo non sono inclusi. Devi valutare tu se puoi guardarli dove vivi.",
+ "archive_tv.own_link": "Indirizzo su archive.org",
+ "archive_tv.own_sure": "Ho controllato la licenza e mi assumo la responsabilità di aggiungere questo film",
+ "archive_tv.own_add": "Aggiungi",
+ "archive_tv.own_remove": "Togli",
+ "archive_tv.own_count": "{count} video, {minutes} minuti",
+ "archive_tv.own_bad": "Deve essere un indirizzo come https://archive.org/details/…",
+ "archive_tv.own_must": "Prima conferma di aver controllato la licenza.",
+ "archive_tv.own_none": "Non c'è nessun video che un browser possa riprodurre.",
+ "archive_tv.own_failed": "L'Internet Archive ora non risponde."
 }

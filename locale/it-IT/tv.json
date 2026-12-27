@@ -90,6 +90,13 @@
     "il canale di natale",
     "il canale natalizio"
    ]
+  },
+  "own": {
+   "name": "I miei film",
+   "names": [
+    "il canale dei miei film",
+    "il mio canale"
+   ]
   }
  },
  "say": {
@@ -113,6 +120,7 @@
   "prev": "Canale precedente",
   "subs": "Sottotitoli",
   "mute": "Togli l'audio",
-  "listen": "Parlami"
+  "listen": "Parlami",
+  "own": "Aggiunto da te"
  }
 }

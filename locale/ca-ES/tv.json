@@ -90,6 +90,13 @@
     "el canal de nadal",
     "el canal nadalenc"
    ]
+  },
+  "own": {
+   "name": "Les meves pel·lícules",
+   "names": [
+    "el canal de les meves pel·lícules",
+    "el meu canal"
+   ]
   }
  },
  "say": {
@@ -113,6 +120,7 @@
   "prev": "Canal anterior",
   "subs": "Subtítols",
   "mute": "Treu el so",
-  "listen": "Parla'm"
+  "listen": "Parla'm",
+  "own": "Afegida per tu"
  }
 }

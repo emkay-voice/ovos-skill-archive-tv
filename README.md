@@ -34,6 +34,7 @@ This is an alpha.
 | 11 | The first cinema | Méliès, Gertie the Dinosaur, the Lumière factory |
 | 12 | Danish silent films | Himmelskibet, Verdens Undergang, Afgrunden |
 | 13 | Christmas | only from 25 November to 6 January |
+| | [My films](#films-of-your-own) | what you have added yourself |
 
 Every film is in [docs/films.md](https://github.com/emkay-voice/ovos-skill-archive-tv/blob/main/docs/films.md).
 The old teaching films are fun and tell something about their time – they are no advice about health, manners or safety today.
@@ -80,7 +81,7 @@ In the control panel (Archive TV), which also lists the channels and what each s
 ## Why the films are free
 
 Being on the Internet Archive doesn't make a film free: anyone can upload, and what the uploader
-wrote about its licence is not checked. So this skill never searches the archive. It shows only the films in
+wrote about its licence is not checked. So this skill never searches the archive. Its own channels show only the films in
 [films.json](https://github.com/emkay-voice/ovos-skill-archive-tv/blob/main/films.json), and each says on what ground:
 
 | Ground | |
@@ -100,10 +101,29 @@ wrote about its licence is not checked. So this skill never searches the archive
 Archive TV is not made by or connected with the Internet Archive. It is a library that lives on
 [donations](https://archive.org/donate).
 
+## Films of your own
+
+In the control panel (Archive TV → My films) you can put in the address of a film or a series at the
+Internet Archive, like `https://archive.org/details/…`. It gets a channel of its own, *My films*; a series that is
+one item there becomes one film per episode. Say "show my own channel".
+
+**You judge the licence yourself**, and the page asks you to say that you have. Many
+well-known films and series are on the archive without being free. *Nu, pogodi!* (the wolf and the hare, from 1969) and
+*La Linea* (the man on the line, whose maker died in 2007) are two that people ask for: both can be found there, some
+copies even marked as free by those who uploaded them, and both are still protected. That is why they are not included,
+and why we don't link to them.
+
+Two that are free, to try it with:
+
+- [Sprite Fright](https://archive.org/details/sprite-fright) – from the Blender Studio, CC BY 4.0. Funny and a bit gory, not for the smallest.
+- [Duck and Cover](https://archive.org/details/DuckandC1951) – Bert the Turtle teaches American schoolchildren about the atom bomb in 1951. Marked public domain by Prelinger Archives.
+
+What you add is kept in the skill's settings on the device. It is shown whatever the language and age settings say.
+
 ## Privacy
 
 The films come straight from archive.org to the screen, so the archive sees the device's internet address and which
-film it plays. Nothing else is sent, and nothing at all until the television is on. When Emkay keeps to the
+film it plays. Nothing else is sent, and nothing at all until the television is on or you add a film of your own. When Emkay keeps to the
 device ("local only"), it stays off.
 
 ## A new film

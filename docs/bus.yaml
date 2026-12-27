@@ -21,6 +21,23 @@ listens:
     does: 'control panel: turns the television off'
     group: control
     reply: "{hidden}"
+  ovos.archive_tv.own.add:
+    does: "control panel: adds an item from the Internet Archive to the user's own channel, once they say they have looked at its licence"
+    group: admin
+    data:
+      link: the item's address at archive.org
+      sure: true – the user has checked that they may watch it
+    reply: "{added: how many films} or {error: a label of the page}"
+  ovos.archive_tv.own.list:
+    does: "control panel: the items the user has added"
+    group: read
+    reply: "{items: [{id, title, count, minutes}]}"
+  ovos.archive_tv.own.remove:
+    does: 'control panel: takes an item out again'
+    group: admin
+    data:
+      id: the item
+    reply: "{removed}"
   ovos.archive_tv.show:
     does: 'control panel: turns the television on at a channel'
     group: control

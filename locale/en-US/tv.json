@@ -90,6 +90,13 @@
     "the christmas channel",
     "the christmas film channel"
    ]
+  },
+  "own": {
+   "name": "My films",
+   "names": [
+    "the my films channel",
+    "my own channel"
+   ]
   }
  },
  "say": {
@@ -113,6 +120,7 @@
   "prev": "Previous channel",
   "subs": "Subtitles",
   "mute": "Sound off",
-  "listen": "Talk to me"
+  "listen": "Talk to me",
+  "own": "Added by you"
  }
 }

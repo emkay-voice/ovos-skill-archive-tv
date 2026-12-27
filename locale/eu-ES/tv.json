@@ -90,6 +90,13 @@
     "eguberrien kanala",
     "eguberri filmen kanala"
    ]
+  },
+  "own": {
+   "name": "Nire filmak",
+   "names": [
+    "nire filmen kanala",
+    "nire kanala"
+   ]
   }
  },
  "say": {
@@ -113,6 +120,7 @@
   "prev": "Aurreko kanala",
   "subs": "Azpitituluak",
   "mute": "Kendu soinua",
-  "listen": "Hitz egin niri"
+  "listen": "Hitz egin niri",
+  "own": "Zuk gehitua"
  }
 }

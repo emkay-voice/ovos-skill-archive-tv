@@ -13,5 +13,16 @@
  "archive_tv.subtitles": "Mostra els subtítols",
  "archive_tv.subtitles_hint": "Els fa una màquina, en anglès. Alguns navegadors els poden traduir al dispositiu.",
  "archive_tv.older": "Mostra també pel·lícules a partir d'uns 12 anys",
- "archive_tv.now": "Ara: {now}"
+ "archive_tv.now": "Ara: {now}",
+ "archive_tv.own": "Les meves pel·lícules",
+ "archive_tv.own_intro": "Posa-hi pel·lícules i sèries teves de l'Internet Archive, i tindran un canal propi. Que una cosa sigui a archive.org no vol dir que sigui lliure: qualsevol hi pot pujar vídeos, i ningú comprova la llicència que hi posen. Sovint les sèries i pel·lícules conegudes estan protegides, i per això no venen de sèrie. Has de comprovar tu si les pots veure al teu país.",
+ "archive_tv.own_link": "Adreça a archive.org",
+ "archive_tv.own_sure": "He comprovat la llicència i em faig responsable de posar-hi aquesta pel·lícula",
+ "archive_tv.own_add": "Afegeix",
+ "archive_tv.own_remove": "Treu",
+ "archive_tv.own_count": "{count} vídeos, {minutes} minuts",
+ "archive_tv.own_bad": "Ha de ser una adreça com https://archive.org/details/…",
+ "archive_tv.own_must": "Primer has de confirmar que has comprovat la llicència.",
+ "archive_tv.own_none": "No hi ha cap vídeo que el navegador pugui reproduir.",
+ "archive_tv.own_failed": "L'Internet Archive no respon ara."
 }

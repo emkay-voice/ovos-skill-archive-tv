@@ -90,6 +90,13 @@
     "de kerstzender",
     "de zender met kerstfilms"
    ]
+  },
+  "own": {
+   "name": "Mijn films",
+   "names": [
+    "de zender met mijn films",
+    "mijn eigen zender"
+   ]
   }
  },
  "say": {
@@ -113,6 +120,7 @@
   "prev": "Vorige zender",
   "subs": "Ondertiteling",
   "mute": "Geluid uit",
-  "listen": "Praat met mij"
+  "listen": "Praat met mij",
+  "own": "Door jou toegevoegd"
  }
 }

@@ -90,6 +90,13 @@
     "julekanalen",
     "kanalen med julefilmer"
    ]
+  },
+  "own": {
+   "name": "Mine filmer",
+   "names": [
+    "kanalen med mine filmer",
+    "min egen kanal"
+   ]
   }
  },
  "say": {
@@ -113,6 +120,7 @@
   "prev": "Forrige kanal",
   "subs": "Undertekster",
   "mute": "Lyd av",
-  "listen": "Snakk til meg"
+  "listen": "Snakk til meg",
+  "own": "Lagt til av deg"
  }
 }

@@ -13,5 +13,16 @@
  "archive_tv.subtitles": "Visa undertexter",
  "archive_tv.subtitles_hint": "De är gjorda av en maskin, på engelska. En del webbläsare kan översätta dem på enheten.",
  "archive_tv.older": "Visa även filmer från cirka 12 år",
- "archive_tv.now": "Nu: {now}"
+ "archive_tv.now": "Nu: {now}",
+ "archive_tv.own": "Mina filmer",
+ "archive_tv.own_intro": "Lägg till egna filmer och serier från Internet Archive, så får de en egen kanal. Att något finns på archive.org betyder inte att det är fritt: vem som helst kan ladda upp videor, och ingen kontrollerar licensen de skriver. Kända serier och filmer är ofta skyddade, och därför finns de inte med från början. Du måste själv bedöma om du får se dem där du bor.",
+ "archive_tv.own_link": "Adress på archive.org",
+ "archive_tv.own_sure": "Jag har kontrollerat licensen och tar själv ansvaret för att lägga till filmen",
+ "archive_tv.own_add": "Lägg till",
+ "archive_tv.own_remove": "Ta bort",
+ "archive_tv.own_count": "{count} videor, {minutes} minuter",
+ "archive_tv.own_bad": "Det måste vara en adress som https://archive.org/details/…",
+ "archive_tv.own_must": "Du måste först säga ja till att du har kontrollerat licensen.",
+ "archive_tv.own_none": "Det finns ingen video som en webbläsare kan spela.",
+ "archive_tv.own_failed": "Internet Archive svarar inte just nu."
 }
