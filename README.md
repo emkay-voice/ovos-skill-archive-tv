@@ -1,22 +1,20 @@
-# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-archive-tv/main/icon.png' card_color='#B71C1C' width='50' height='50' style='vertical-align:bottom'/> Archive TV
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-archive/main/icon.png' card_color='#B71C1C' width='50' height='50' style='vertical-align:bottom'/> Archive TV
 
 Old television with channels: cartoons, space, trains, silent comedy and the first films ever made,
 from the [Internet Archive](https://archive.org). You don't pick a film, you turn on a channel and see
-what is on. Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS with a screen that shows web pages.
+what is on. A provider for [ovos-skill-tv](https://github.com/emkay-voice/ovos-skill-tv), which is the television itself.
+Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS with a screen that shows web pages.
 
 This is an alpha.
 
 ## Examples
 
-- "Show Archive TV"
+- "Turn on the TV channels", "next channel"
 - "Show the cartoon channel", "switch to the space channel"
-- "Next channel", "previous channel"
-- "What is on Archive TV?"
-- "Which channels does Archive TV have?"
-- "Turn on the subtitles", "subtitles off"
-- "Only show films in my language", "show films in all languages"
-- "Stop"
+- "What is on the space channel?"
 - "Play A Is for Atom", "play the film Big Buck Bunny" – one film from the start ([below](#one-film-again))
+
+This was the skill ovos-skill-archive-tv until 0.1.0a4. It is now a provider, so the television can have other channels beside these.
 
 ## The channels
 
@@ -37,7 +35,7 @@ This is an alpha.
 | 13 | Christmas | only from 25 November to 6 January |
 | | [My films](#films-of-your-own) | what you have added yourself |
 
-Every film is in [docs/films.md](https://github.com/emkay-voice/ovos-skill-archive-tv/blob/main/docs/films.md).
+Every film is in [docs/films.md](https://github.com/emkay-voice/ovos-tv-provider-archive/blob/main/docs/films.md).
 The old teaching films are fun and tell something about their time – they are no advice about health, manners or safety today.
 
 ## How it works
@@ -46,16 +44,7 @@ The old teaching films are fun and tell something about their time – they are 
 round, but by the round's number and not by chance. Every device with the same settings shows the same
 film at the same moment.
 
-**It steps aside when you talk.** Say the wake word and the television leaves the screen and goes
-quiet, so you can hear and be heard. A few seconds after the conversation it is back, where the film has got to by then.
-"Stop" turns it off; so does music, or a skill that needs the screen for itself.
-
-**On the screen** a tap shows the buttons: channel down and up, what's on, subtitles, sound, and
-one to talk to the assistant. If the browser won't play sound before somebody has touched the
-screen, the film starts without, and a tap gives the sound.
-
-The page needs a screen that shows web pages in `SYSTEM_HtmlFrame`, plays H.264 video and has a
-right clock: Emkay does. A screen without a web view shows nothing from this skill.
+The channels need a device with a right clock and a screen that plays H.264 video.
 
 ## Languages and subtitles
 
@@ -65,16 +54,15 @@ right clock: Emkay does. A screen without a web view shows nothing from this ski
   and advertising films. They have mistakes. In a browser with a translator of its own (`Translator`, in
   Chrome and Edge on a computer) they are put into your language on the device; tap the
   subtitles button once, so the browser may fetch the language. Elsewhere they stay English. The cartoons have none.
-- **The skill** speaks Catalan, Danish, Dutch, English, French, Galician, German, Italian, Norwegian
+- **The channels** have names in Catalan, Danish, Dutch, English, French, Galician, German, Italian, Norwegian
   (bokmål), Portuguese (Brazil and Portugal), Spanish, Swedish and Basque. Everything except English and
   Danish is machine translated and not checked by native speakers – corrections are very welcome.
 
 ## Settings
 
-In the control panel (Archive TV), which also lists the channels and what each shows now:
+In the control panel (Archive TV):
 
 - **Films in these languages** – all languages (to begin with), my language and films without words, or only films without words.
-- **Show subtitles** – on to begin with.
 - **Also show films for about 12 years and up** – off to begin with. We looked through stills from every film,
   not every minute of it, and left out those with racist caricatures that we found. They are still
   films from another time.
@@ -82,8 +70,8 @@ In the control panel (Archive TV), which also lists the channels and what each s
 ## Why the films are free
 
 Being on the Internet Archive doesn't make a film free: anyone can upload, and what the uploader
-wrote about its licence is not checked. So this skill never searches the archive. Its own channels show only the films in
-[films.json](https://github.com/emkay-voice/ovos-skill-archive-tv/blob/main/films.json), and each says on what ground:
+wrote about its licence is not checked. So this never searches the archive. Its own channels show only the films in
+[films.json](https://github.com/emkay-voice/ovos-tv-provider-archive/blob/main/films.json), and each says on what ground:
 
 | Ground | |
 |---|---|
@@ -93,11 +81,11 @@ wrote about its licence is not checked. So this skill never searches the archive
 | `us` | an American film whose copyright has run out in the United States: published more than 95 years ago, not renewed, or marked public domain by the archive that holds it. The EU then counts it as free too, by the rule of the shorter term ([directive 2006/116/EC](https://eur-lex.europa.eu/eli/dir/2006/116/oj), article 7) |
 
 - **In Germany** the `us` films are left out: a treaty with the United States from 1892 can keep them protected there.
-  The skill goes by the location in the device's settings.
+  It goes by the location in the device's settings.
 - **Silent films** play without sound, since the music people have put to them is often new and not free.
 - For the cartoons, that the copyright was not renewed is what the lists of public-domain cartoons say; we have not looked each one up in the copyright records.
 - This is our best judgement, not legal advice. Think a film shouldn't be here?
-  [Say so](https://github.com/emkay-voice/ovos-skill-archive-tv/issues) and it is taken out.
+  [Say so](https://github.com/emkay-voice/ovos-tv-provider-archive/issues) and it is taken out.
 
 Archive TV is not made by or connected with the Internet Archive. It is a library that lives on
 [donations](https://archive.org/donate).
@@ -105,16 +93,9 @@ Archive TV is not made by or connected with the Internet Archive. It is a librar
 ## One film again
 
 A channel is television: you see what is on. To see a film you remember once more, ask for it by name: "play Big
-Buck Bunny". It then plays from the start in OVOS' own media player (OCP), where pause and stop work as with everything
-else. The names are in [docs/films.md](docs/films.md) and on the card before each film. The films you added yourself can be asked for too.
-
-It is the same hand-picked films, not a search of the whole archive. For that kind of thing there are other media
-providers for OCP. Two things are different from the channels: there are no subtitles, and films shown without sound
-(the silent ones, mostly) can't be asked for, since the music put on them later isn't free and the media player can't
-leave it out.
-
-The skill brings a MediaProvider (`provider.py`) for this. OCP loads it by itself; to turn it off, set
-`"media_providers": {"archive-tv": {"enabled": false}}` in `mycroft.conf`.
+Buck Bunny". It then plays from the start, and "pause" and "stop" work as with everything else. The names are in
+[docs/films.md](https://github.com/emkay-voice/ovos-tv-provider-archive/blob/main/docs/films.md) and on the card before each film.
+The films you added yourself can be asked for too. It is the same hand-picked films, not a search of the whole archive.
 
 ## Films of your own
 
@@ -133,7 +114,7 @@ Two that are free, to try it with:
 - [Sprite Fright](https://archive.org/details/sprite-fright) – from the Blender Studio, CC BY 4.0. Funny and a bit gory, not for the smallest.
 - [Duck and Cover](https://archive.org/details/DuckandC1951) – Bert the Turtle teaches American schoolchildren about the atom bomb in 1951. Marked public domain by Prelinger Archives.
 
-What you add is kept in the skill's settings on the device. It is shown whatever the language and age settings say.
+What you add is kept in the television's settings on the device. It is shown whatever the language and age settings say.
 
 ## Privacy
 
@@ -147,22 +128,18 @@ Add it to `films.json` with its file, length, ground and why, and to a channel; 
 `python tools/films_md.py`. `python tools/check_films.py` asks the archive whether every film
 is still there; a workflow does it every Monday.
 
-## Category
-
-**Entertainment**
-
 ## Tags
 
 #television #films #cartoons #internetarchive #publicdomain #nasa #emkay
 
 ## Questions and ideas
 
-Ask, share an idea or show what you made in [Store & Skills](https://github.com/orgs/emkay-voice/discussions/categories/store-skills) in Emkay's discussions – reading needs no account. Something that doesn't work goes in this repo's [issues](https://github.com/emkay-voice/ovos-skill-archive-tv/issues).
+Ask, share an idea or show what you made in [Store & Skills](https://github.com/orgs/emkay-voice/discussions/categories/store-skills) in Emkay's discussions – reading needs no account. Something that doesn't work goes in this repo's [issues](https://github.com/emkay-voice/ovos-tv-provider-archive/issues).
 
 ## License
 
 Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
 
-That is the skill. The films are their makers' own: most are in the public domain, and those from the Blender
+That is the provider. The films are their makers' own: most are in the public domain, and those from the Blender
 studio are shown under Creative Commons Attribution, with their makers' names on the title card and in
-[docs/films.md](https://github.com/emkay-voice/ovos-skill-archive-tv/blob/main/docs/films.md).
+[docs/films.md](https://github.com/emkay-voice/ovos-tv-provider-archive/blob/main/docs/films.md).

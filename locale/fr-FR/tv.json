@@ -99,28 +99,5 @@
    ]
   }
  },
- "say": {
-  "on_now": "Sur {channel}, il y a {title}. Ensuite vient {next}.",
-  "list": "Voici les chaînes : {list}.",
-  "and": "et",
-  "not_now": "{channel} n'émet pas en ce moment.",
-  "local_only": "Je reste sur cet appareil pour le moment, et Archives TV va chercher ses films sur internet.",
-  "subtitles_on": "Les sous-titres sont activés.",
-  "subtitles_off": "Les sous-titres sont désactivés.",
-  "my_language": "D'accord, seulement des films dans ta langue et des films sans paroles.",
-  "all_languages": "D'accord, des films dans toutes les langues."
- },
- "screen": {
-  "source": "De l'Internet Archive",
-  "cant": "Impossible de charger ce film pour le moment.",
-  "next": "Chaîne suivante",
-  "upnext": "Ensuite",
-  "sound": "Touche pour le son",
-  "guide": "En ce moment",
-  "prev": "Chaîne précédente",
-  "subs": "Sous-titres",
-  "mute": "Couper le son",
-  "listen": "Parle-moi",
-  "own": "Ajouté par toi"
- }
+ "own": "Ajouté par toi"
 }

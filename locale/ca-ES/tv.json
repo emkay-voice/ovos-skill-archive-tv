@@ -99,28 +99,5 @@
    ]
   }
  },
- "say": {
-  "on_now": "A {channel} fan {title}. Després ve {next}.",
-  "list": "Aquests són els canals: {list}.",
-  "and": "i",
-  "not_now": "{channel} no emet ara.",
-  "local_only": "Ara no surto d'aquest dispositiu, i Arxiu TV porta les pel·lícules d'internet.",
-  "subtitles_on": "Subtítols activats.",
-  "subtitles_off": "Subtítols desactivats.",
-  "my_language": "D'acord, només pel·lícules en la teva llengua i pel·lícules sense paraules.",
-  "all_languages": "D'acord, pel·lícules en totes les llengües."
- },
- "screen": {
-  "source": "De l'Internet Archive",
-  "cant": "Ara no es pot portar aquesta pel·lícula.",
-  "next": "Canal següent",
-  "upnext": "Després",
-  "sound": "Toca per sentir-ho",
-  "guide": "Ara en emissió",
-  "prev": "Canal anterior",
-  "subs": "Subtítols",
-  "mute": "Treu el so",
-  "listen": "Parla'm",
-  "own": "Afegida per tu"
- }
+ "own": "Afegida per tu"
 }

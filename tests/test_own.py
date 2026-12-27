@@ -1,8 +1,9 @@
 """The user's own films: links, the archive's answers, and the channel."""
 import pytest
-from test_skill import ask, params, say
+from conftest import NOON, ask
+from ovos_bus_client.message import Message
 
-from ovos_skill_archive_tv import own
+from ovos_tv_provider_archive import own
 
 SERIES = {"metadata": {"title": "A series", "creator": ["Somebody"], "year": "1920"}, "files": [
     {"name": "ep1.mp4", "source": "original", "format": "MPEG4", "length": "600", "height": "1080"},
@@ -33,55 +34,48 @@ def test_nothing_to_play(answer):
     assert own.read("x", answer)["films"] == []
 
 
-@pytest.fixture
-def tv(skill):
-    skill.asked = []
+@pytest.fixture(autouse=True)
+def archive(tv):
+    tv.asked = []
 
-    def archive(item):
-        skill.asked.append(item)
+    def answer(item):
+        tv.asked.append(item)
         return SERIES
-    skill._ask_archive = archive
-    return skill
+    tv._ask_archive = answer
 
 
 def test_added_and_watched_and_removed(tv):
+    tv.channels("en-US", "US")
     assert ask(tv, "own.add", link=LINK, sure=True) == {"added": 2}
     ask(tv, "own.add", link=LINK, sure=True)              # once more: still once
     assert ask(tv, "own.list")["items"] == [{"id": "a-series", "title": "A series", "count": 2, "minutes": 15}]
-    tv.handle_watch(say("show my own channel"))
-    p = params(tv.pages[0])
-    channel = p["channels"][-1]
-    assert p["channel"] == "own" == channel["id"] and channel["name"] == "My films"
-    film = p["films"][channel["plan"][0][1]]
-    assert film["url"].startswith("https://archive.org/download/a-series/ep") and film["licence"] == "Added by you"
+    assert tv.channels("en-US", "US")[-1].name == "My films" and tv.calls["changed"] == 2
+    film = tv.programmes("own", NOON, NOON + 900, "en-US")[0]
+    assert film.url.startswith("https://archive.org/download/a-series/ep") and film.licence == "Added by you"
+    assert tv.find("ep1", "en-US")[0].title == "ep1"
     assert ask(tv, "own.remove", id="a-series") == {"removed": True}
-    assert "own" not in tv._lineup()
+    assert "own" not in [c.id for c in tv.channels("en-US", "US")]
 
 
 def test_the_user_must_say_they_have_checked_the_licence(tv):
-    assert ask(tv, "own.add", link=LINK, sure=False) == {"error": "archive_tv.own_must"}
+    assert ask(tv, "own.add", link=LINK, sure=False) == {"error": "tv_archive.own_must"}
     assert tv.asked == [] and tv._own() == []
 
 
 def test_what_goes_wrong_is_said(tv):
-    assert ask(tv, "own.add", link="https://example.org/x", sure=True) == {"error": "archive_tv.own_bad"}
+    assert ask(tv, "own.add", link="https://example.org/x", sure=True) == {"error": "tv_archive.own_bad"}
 
 
 def test_no_videos_or_no_answer(tv):
     tv._ask_archive = lambda item: {}
-    assert tv._add_own({"link": LINK, "sure": True}) == {"error": "archive_tv.own_none"}
+    assert tv._add_own({"link": LINK, "sure": True}) == {"error": "tv_archive.own_none"}
 
     def offline(item):
         raise OSError("offline")
     tv._ask_archive = offline
-    assert tv._add_own({"link": LINK, "sure": True}) == {"error": "archive_tv.own_failed"}
+    assert tv._add_own({"link": LINK, "sure": True}) == {"error": "tv_archive.own_failed"}
 
 
 def test_local_only_asks_nobody(tv):
-    tv._local_only = True
-    assert tv._add_own({"link": LINK, "sure": True}) == {"error": "archive_tv.own_failed"} and tv.asked == []
-
-
-def test_without_own_films_there_is_no_own_channel(tv):
-    tv.handle_watch(say("show my own channel"))
-    assert tv.pages == [] and "My films" in tv.said[0]
+    tv.bus.emit(Message("ovos.local_only.changed", {"enabled": True}))
+    assert tv._add_own({"link": LINK, "sure": True}) == {"error": "tv_archive.own_failed"} and tv.asked == []

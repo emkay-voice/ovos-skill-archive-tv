@@ -99,28 +99,5 @@
    ]
   }
  },
- "say": {
-  "on_now": "{channel} is showing {title}. Next is {next}.",
-  "list": "These channels are on: {list}.",
-  "and": "and",
-  "not_now": "{channel} is not on right now.",
-  "local_only": "I am keeping to this device right now, and Archive TV gets its films from the internet.",
-  "subtitles_on": "Subtitles are on.",
-  "subtitles_off": "Subtitles are off.",
-  "my_language": "Okay, only films in your language, and films without words.",
-  "all_languages": "Okay, films in all languages."
- },
- "screen": {
-  "source": "From the Internet Archive",
-  "cant": "This film can't be fetched right now.",
-  "next": "Next channel",
-  "upnext": "Next",
-  "sound": "Tap for sound",
-  "guide": "What's on",
-  "prev": "Previous channel",
-  "subs": "Subtitles",
-  "mute": "Sound off",
-  "listen": "Talk to me",
-  "own": "Added by you"
- }
+ "own": "Added by you"
 }

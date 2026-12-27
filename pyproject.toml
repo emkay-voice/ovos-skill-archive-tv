@@ -3,15 +3,15 @@ requires = ["setuptools>=64"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "ovos-skill-archive-tv"
-version = "0.1.0a4"
-description = "Old television with channels, from the Internet Archive: cartoons, space, trains, silent comedy and the first films ever made – chosen by hand, free to show, and the same on every device at the same time. Made for Emkay, works on any OpenVoiceOS."
+name = "ovos-tv-provider-archive"
+version = "0.1.0a1"
+description = "Old television for ovos-skill-tv, from the Internet Archive: cartoons, space, trains, silent comedy and the first films ever made. Chosen by hand and free to show."
 readme = "README.md"
 license = {text = "Apache-2.0"}
 authors = [{name = "emkay-voice"}]
 maintainers = [{name = "Andreas Lorensen"}]
 requires-python = ">=3.10"
-keywords = ["ovos", "openvoiceos", "skill", "voice", "assistant", "television", "internet archive", "public domain", "films", "cartoons", "nasa", "emkay"]
+keywords = ["ovos", "openvoiceos", "plugin", "television provider", "assistant", "television", "internet archive", "public domain", "films", "cartoons", "nasa", "emkay"]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "License :: OSI Approved :: Apache Software License",
@@ -21,31 +21,27 @@ classifiers = [
     "Topic :: Multimedia :: Sound/Audio :: Speech",
 ]
 dependencies = [
-    "ovos-workshop>=0.0.15,<10.0.0",
-    "ovos-bus-names>=0.1.0a1",
+    "ovos-skill-tv>=0.1.0a1",
     "requests",
 ]
 
 [project.optional-dependencies]
-test = ["pytest", "ovos-plugin-manager>=2.8.0a1", "mediavocab>=1.0.0"]
+test = ["pytest"]
 
 [project.urls]
-Homepage = "https://github.com/emkay-voice/ovos-skill-archive-tv"
-Issues = "https://github.com/emkay-voice/ovos-skill-archive-tv/issues"
+Homepage = "https://github.com/emkay-voice/ovos-tv-provider-archive"
+Issues = "https://github.com/emkay-voice/ovos-tv-provider-archive/issues"
 Emkay = "https://github.com/emkay-voice/emkay"
-Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-archive-tv/main/icon.png"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-archive/main/icon.png"
 
-[project.entry-points."opm.skill"]
-"ovos-skill-archive-tv.emkay-voice" = "ovos_skill_archive_tv:ArchiveTVSkill"
-
-[project.entry-points."opm.media.provider"]
-archive-tv = "ovos_skill_archive_tv.provider:ArchiveTVProvider"
+[project.entry-points."ovos.tv.provider"]
+archive = "ovos_tv_provider_archive:ArchiveProvider"
 
 [tool.setuptools]
-packages = ["ovos_skill_archive_tv"]
+packages = ["ovos_tv_provider_archive"]
 
 [tool.setuptools.package-dir]
-ovos_skill_archive_tv = ""
+ovos_tv_provider_archive = ""
 
 [tool.setuptools.package-data]
-ovos_skill_archive_tv = ["locale/**/*", "*.html", "*.json", "*.png", "*.svg"]
+ovos_tv_provider_archive = ["locale/**/*", "*.html", "*.json", "*.png", "*.svg"]

@@ -99,28 +99,5 @@
    ]
   }
  },
- "say": {
-  "on_now": "Su {channel} c'è {title}. Dopo arriva {next}.",
-  "list": "Questi sono i canali: {list}.",
-  "and": "e",
-  "not_now": "{channel} ora non trasmette.",
-  "local_only": "Ora non esco da questo dispositivo, e Archivio TV prende i suoi film da internet.",
-  "subtitles_on": "Sottotitoli attivati.",
-  "subtitles_off": "Sottotitoli disattivati.",
-  "my_language": "Va bene, solo film nella tua lingua e film senza parole.",
-  "all_languages": "Va bene, film in tutte le lingue."
- },
- "screen": {
-  "source": "Dall'Internet Archive",
-  "cant": "Ora non si può prendere questo film.",
-  "next": "Canale successivo",
-  "upnext": "Dopo",
-  "sound": "Tocca per l'audio",
-  "guide": "In onda ora",
-  "prev": "Canale precedente",
-  "subs": "Sottotitoli",
-  "mute": "Togli l'audio",
-  "listen": "Parlami",
-  "own": "Aggiunto da te"
- }
+ "own": "Aggiunto da te"
 }

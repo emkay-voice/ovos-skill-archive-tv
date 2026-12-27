@@ -99,28 +99,5 @@
    ]
   }
  },
- "say": {
-  "on_now": "{channel} visar {title}. Sedan kommer {next}.",
-  "list": "De här kanalerna sänder: {list}.",
-  "and": "och",
-  "not_now": "{channel} sänder inte just nu.",
-  "local_only": "Jag håller mig till den här enheten just nu, och Arkiv-TV hämtar sina filmer på nätet.",
-  "subtitles_on": "Undertexterna är på.",
-  "subtitles_off": "Undertexterna är av.",
-  "my_language": "Okej, bara filmer på ditt språk och filmer utan ord.",
-  "all_languages": "Okej, filmer på alla språk."
- },
- "screen": {
-  "source": "Från Internet Archive",
-  "cant": "Filmen kan inte hämtas just nu.",
-  "next": "Nästa kanal",
-  "upnext": "Sedan",
-  "sound": "Tryck för ljud",
-  "guide": "Det här visas nu",
-  "prev": "Föregående kanal",
-  "subs": "Undertexter",
-  "mute": "Ljud av",
-  "listen": "Prata med mig",
-  "own": "Tillagd av dig"
- }
+ "own": "Tillagd av dig"
 }

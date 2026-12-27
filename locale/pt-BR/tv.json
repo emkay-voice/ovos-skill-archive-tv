@@ -99,28 +99,5 @@
    ]
   }
  },
- "say": {
-  "on_now": "Em {channel} está passando {title}. A seguir vem {next}.",
-  "list": "Estes são os canais: {list}.",
-  "and": "e",
-  "not_now": "{channel} não está no ar agora.",
-  "local_only": "Agora não saio deste dispositivo, e o Arquivo TV busca os filmes na internet.",
-  "subtitles_on": "Legendas ligadas.",
-  "subtitles_off": "Legendas desligadas.",
-  "my_language": "Tudo bem, só filmes na sua língua e filmes sem palavras.",
-  "all_languages": "Tudo bem, filmes em todas as línguas."
- },
- "screen": {
-  "source": "Do Internet Archive",
-  "cant": "Agora não dá para buscar este filme.",
-  "next": "Canal seguinte",
-  "upnext": "A seguir",
-  "sound": "Toque para ouvir",
-  "guide": "Agora no ar",
-  "prev": "Canal anterior",
-  "subs": "Legendas",
-  "mute": "Tirar o som",
-  "listen": "Fale comigo",
-  "own": "Adicionado por você"
- }
+ "own": "Adicionado por você"
 }

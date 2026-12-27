@@ -99,28 +99,5 @@
    ]
   }
  },
- "say": {
-  "on_now": "{channel} viser {title}. Etterpå kommer {next}.",
-  "list": "Disse kanalene sender: {list}.",
-  "and": "og",
-  "not_now": "{channel} sender ikke akkurat nå.",
-  "local_only": "Jeg holder meg til denne enheten akkurat nå, og Arkiv-TV henter filmene sine på nettet.",
-  "subtitles_on": "Undertekstene er på.",
-  "subtitles_off": "Undertekstene er av.",
-  "my_language": "Ok, bare filmer på ditt språk og filmer uten ord.",
-  "all_languages": "Ok, filmer på alle språk."
- },
- "screen": {
-  "source": "Fra Internet Archive",
-  "cant": "Filmen kan ikke hentes akkurat nå.",
-  "next": "Neste kanal",
-  "upnext": "Etterpå",
-  "sound": "Trykk for lyd",
-  "guide": "Dette sender vi nå",
-  "prev": "Forrige kanal",
-  "subs": "Undertekster",
-  "mute": "Lyd av",
-  "listen": "Snakk til meg",
-  "own": "Lagt til av deg"
- }
+ "own": "Lagt til av deg"
 }

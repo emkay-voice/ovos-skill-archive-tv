@@ -1,76 +1,40 @@
 # The bus messages this repo sends and hears – read by the Emkay technical manual
 # (emkay.ai/technical-manual), format: github.com/emkay-voice/design/blob/main/guide/bus.md
 
-emits:
-  ovos.archive_tv.hidden:
-    when: the television was turned off (not when it only steps aside while someone talks)
-  ovos.archive_tv.shown:
-    when: the television was turned on, or changed channel by voice or from the control panel
-    data:
-      channel: the channel's id (cartoons, space, howitworks …)
-  ovos.local_only.status:
-    when: the skill starts – asks whether the device keeps to itself
 listens:
-  gui.page.show:
-    does: another skill shows a page – one that keeps the screen turns the television off, any other is waited for
-  ovos.archive_tv.channels:
-    does: 'control panel: the channels on now'
+  ovos.tv.archive.settings:
+    does: 'control panel: which films the channels show'
     group: read
-    reply: "{items: [{id, name, now}], shown: the channel on, or null} – now is the film's title"
-  ovos.archive_tv.hide:
-    does: 'control panel: turns the television off'
-    group: control
-    reply: "{hidden}"
-  ovos.archive_tv.own.add:
-    does: "control panel: adds an item from the Internet Archive to the user's own channel, once they say they have looked at its licence"
+    reply: '{languages, older}'
+  ovos.tv.archive.save:
+    does: 'control panel: saves it'
+    group: admin
+    data:
+      languages: all, mine or none (films without words)
+      older: true – also films for about 12 years and up
+    reply: '{saved}'
+  ovos.tv.archive.own.list:
+    does: 'control panel: the items the user has added'
+    group: read
+    reply: '{items: [{id, title, count, minutes}]}'
+  ovos.tv.archive.own.add:
+    does: 'control panel: adds an item from the Internet Archive to the user''s own channel, once they say they have looked at its licence'
     group: admin
     data:
       link: the item's address at archive.org
       sure: true – the user has checked that they may watch it
-    reply: "{added: how many films} or {error: a label of the page}"
-  ovos.archive_tv.own.list:
-    does: "control panel: the items the user has added"
-    group: read
-    reply: "{items: [{id, title, count, minutes}]}"
-  ovos.archive_tv.own.remove:
+    reply: '{added: how many films} or {error: a label of the page}'
+  ovos.tv.archive.own.remove:
     does: 'control panel: takes an item out again'
     group: admin
     data:
       id: the item
-    reply: "{removed}"
-  ovos.archive_tv.show:
-    does: 'control panel: turns the television on at a channel'
-    group: control
-    data:
-      id: the channel's id
-    reply: "{shown} or {error}"
-  ovos.common_play.player.state:
-    does: turns the television off when OCP starts to play
+    reply: '{removed}'
   ovos.local_only.changed:
-    does: turns the television off while the device keeps to itself, since its films come from the internet
+    does: asks the archive nothing while the device keeps to itself
     data:
       enabled: true or false
   ovos.local_only.status.response:
-    does: the same, as the answer when the skill starts
+    does: the same, when somebody asks for the status
     data:
       enabled: true or false
-  ovos-skill-archive-tv.emkay-voice.channel:
-    does: somebody changed the channel on the screen – "next channel" goes on from there
-    data:
-      channel: the channel's id
-  ovos-skill-archive-tv.emkay-voice.subtitles:
-    does: somebody turned the subtitles on or off on the screen – kept as the setting
-    data:
-      on: true or false
-  recognizer_loop:audio_output_end:
-    does: the assistant is done speaking – the television comes back a little later
-  recognizer_loop:audio_output_start:
-    does: the assistant speaks – the television stays away meanwhile
-  recognizer_loop:record_begin:
-    does: someone talks to the assistant – the television steps aside
-  recognizer_loop:utterance:
-    does: someone talks to the assistant – the television steps aside
-  recognizer_loop:wakeword:
-    does: someone talks to the assistant – the television steps aside
-  speak:
-    does: the assistant says something – the television steps aside

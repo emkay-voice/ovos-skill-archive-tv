@@ -99,28 +99,5 @@
    ]
   }
  },
- "say": {
-  "on_now": "En {channel} botan {title}. Despois vén {next}.",
-  "list": "Estas son as canles: {list}.",
-  "and": "e",
-  "not_now": "{channel} non emite agora.",
-  "local_only": "Agora non saio deste dispositivo, e Arquivo TV trae as súas películas de internet.",
-  "subtitles_on": "Subtítulos activados.",
-  "subtitles_off": "Subtítulos desactivados.",
-  "my_language": "Vale, só películas na túa lingua e películas sen palabras.",
-  "all_languages": "Vale, películas en todas as linguas."
- },
- "screen": {
-  "source": "Do Internet Archive",
-  "cant": "Agora non se pode traer esta película.",
-  "next": "Canle seguinte",
-  "upnext": "Despois",
-  "sound": "Toca para oír",
-  "guide": "Agora en emisión",
-  "prev": "Canle anterior",
-  "subs": "Subtítulos",
-  "mute": "Quitar o son",
-  "listen": "Fálame",
-  "own": "Engadida por ti"
- }
+ "own": "Engadida por ti"
 }
