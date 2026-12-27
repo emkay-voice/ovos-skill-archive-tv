@@ -1,0 +1,17 @@
+{
+ "archive_tv.title": "Arxiu TV",
+ "archive_tv.intro": "Televisió antiga amb canals, de l'Internet Archive. Les pel·lícules estan triades a mà i són lliures. Venen directament d'archive.org, que llavors veu l'adreça d'internet d'aquest dispositiu.",
+ "archive_tv.channels": "Canals ara",
+ "archive_tv.watch": "Mira",
+ "archive_tv.shown": "És a la pantalla.",
+ "archive_tv.off": "Apaga",
+ "archive_tv.settings": "Configuració",
+ "archive_tv.languages": "Pel·lícules en aquestes llengües",
+ "archive_tv.all": "Totes les llengües",
+ "archive_tv.mine": "La meva llengua i pel·lícules sense paraules",
+ "archive_tv.none": "Només pel·lícules sense paraules",
+ "archive_tv.subtitles": "Mostra els subtítols",
+ "archive_tv.subtitles_hint": "Els fa una màquina, en anglès. Alguns navegadors els poden traduir al dispositiu.",
+ "archive_tv.older": "Mostra també pel·lícules a partir d'uns 12 anys",
+ "archive_tv.now": "Ara: {now}"
+}

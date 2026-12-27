@@ -1,0 +1,81 @@
+{
+ "controlpanel": 1,
+ "id": "archive_tv",
+ "title": "archive_tv.title",
+ "group": "screen",
+ "icon": "controlpanel.svg",
+ "bus": "ovos.archive_tv.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "archive_tv.intro"
+  },
+  {
+   "type": "list",
+   "heading": "archive_tv.channels",
+   "query": "ovos.archive_tv.channels",
+   "key": "id",
+   "title": "{name}",
+   "meta": "archive_tv.now",
+   "refresh": 30,
+   "actions": [
+    {
+     "label": "archive_tv.watch",
+     "send": "ovos.archive_tv.show",
+     "done": "archive_tv.shown"
+    }
+   ]
+  },
+  {
+   "type": "actions",
+   "actions": [
+    {
+     "label": "archive_tv.off",
+     "send": "ovos.archive_tv.hide"
+    }
+   ]
+  },
+  {
+   "type": "form",
+   "heading": "archive_tv.settings",
+   "save": {
+    "settings": true
+   },
+   "fields": [
+    {
+     "name": "languages",
+     "label": "archive_tv.languages",
+     "type": "select",
+     "default": "all",
+     "options": [
+      {
+       "value": "all",
+       "label": "archive_tv.all"
+      },
+      {
+       "value": "mine",
+       "label": "archive_tv.mine"
+      },
+      {
+       "value": "none",
+       "label": "archive_tv.none"
+      }
+     ]
+    },
+    {
+     "name": "subtitles",
+     "label": "archive_tv.subtitles",
+     "type": "checkbox",
+     "default": true,
+     "hint": "archive_tv.subtitles_hint"
+    },
+    {
+     "name": "older",
+     "label": "archive_tv.older",
+     "type": "checkbox",
+     "default": false
+    }
+   ]
+  }
+ ]
+}

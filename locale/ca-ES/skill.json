@@ -1,0 +1,25 @@
+{
+ "skill_id": "ovos-skill-archive-tv.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-archive-tv",
+ "package_name": "ovos-skill-archive-tv",
+ "pip_spec": "ovos-skill-archive-tv",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Arxiu TV",
+ "description": "Televisió antiga amb canals, de l'Internet Archive: dibuixos animats, l'espai, trens, comèdia muda i les primeres pel·lícules de la història. Les pel·lícules estan triades a mà i són lliures, i tots els dispositius mostren el mateix alhora.",
+ "examples": [
+  "posa el canal de dibuixos animats",
+  "posa arxiu tv",
+  "mostra el canal de l'espai",
+  "canal següent",
+  "què hi ha a arxiu tv",
+  "activa els subtítols"
+ ],
+ "tags": [
+  "emkay",
+  "televisió",
+  "pel·lícules",
+  "dibuixos animats"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-archive-tv/main/icon.png"
+}

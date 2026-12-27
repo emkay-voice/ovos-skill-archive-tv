@@ -1,0 +1,17 @@
+{
+ "archive_tv.title": "Arquivo TV",
+ "archive_tv.intro": "Televisão antiga com canais, do Internet Archive. Os filmes são escolhidos à mão e livres. Vêm diretamente do archive.org, que vê então o endereço de internet deste dispositivo.",
+ "archive_tv.channels": "Canais agora",
+ "archive_tv.watch": "Ver",
+ "archive_tv.shown": "Está no ecrã.",
+ "archive_tv.off": "Desligar",
+ "archive_tv.settings": "Definições",
+ "archive_tv.languages": "Filmes nestas línguas",
+ "archive_tv.all": "Todas as línguas",
+ "archive_tv.mine": "A minha língua e filmes sem palavras",
+ "archive_tv.none": "Só filmes sem palavras",
+ "archive_tv.subtitles": "Mostrar legendas",
+ "archive_tv.subtitles_hint": "São feitas por uma máquina, em inglês. Alguns navegadores conseguem traduzi-las no dispositivo.",
+ "archive_tv.older": "Mostrar também filmes a partir dos 12 anos, mais ou menos",
+ "archive_tv.now": "Agora: {now}"
+}

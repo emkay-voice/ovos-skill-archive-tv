@@ -1,0 +1,30 @@
+{"utterance": "mostra film in tutte le lingue", "lang": "it-IT", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "all_languages.intent", "machine_generated": true}
+{"utterance": "archivio tv in tutte le lingue", "lang": "it-IT", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "all_languages.intent", "machine_generated": true}
+{"utterance": "film in tutte le lingue", "lang": "it-IT", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "all_languages.intent", "machine_generated": true}
+{"utterance": "quali canali ha archivio tv", "lang": "it-IT", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "quali canali ci sono su archivio tv", "lang": "it-IT", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "elenca i canali di archivio tv", "lang": "it-IT", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "mostra solo film nella mia lingua", "lang": "it-IT", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "my_language.intent", "machine_generated": true}
+{"utterance": "archivio tv solo nella mia lingua", "lang": "it-IT", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "my_language.intent", "machine_generated": true}
+{"utterance": "solo film che capisco", "lang": "it-IT", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "my_language.intent", "machine_generated": true}
+{"utterance": "prossimo canale", "lang": "it-IT", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "next.intent", "machine_generated": true}
+{"utterance": "passa al prossimo canale", "lang": "it-IT", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "next.intent", "machine_generated": true}
+{"utterance": "cambia canale", "lang": "it-IT", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "next.intent", "machine_generated": true}
+{"utterance": "canale precedente", "lang": "it-IT", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "previous.intent", "machine_generated": true}
+{"utterance": "torna al canale precedente", "lang": "it-IT", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "previous.intent", "machine_generated": true}
+{"utterance": "un canale indietro", "lang": "it-IT", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "previous.intent", "machine_generated": true}
+{"utterance": "metti l' archivio tv", "lang": "it-IT", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "start.intent", "machine_generated": true}
+{"utterance": "mostra l' archivio televisione", "lang": "it-IT", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "start.intent", "machine_generated": true}
+{"utterance": "apri l' archivio tv", "lang": "it-IT", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "start.intent", "machine_generated": true}
+{"utterance": "disattiva i sottotitoli", "lang": "it-IT", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "subtitles_off.intent", "machine_generated": true}
+{"utterance": "togli i sottotitoli", "lang": "it-IT", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "subtitles_off.intent", "machine_generated": true}
+{"utterance": "senza sottotitoli", "lang": "it-IT", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "subtitles_off.intent", "machine_generated": true}
+{"utterance": "attiva i sottotitoli", "lang": "it-IT", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "subtitles_on.intent", "machine_generated": true}
+{"utterance": "metti i sottotitoli", "lang": "it-IT", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "subtitles_on.intent", "machine_generated": true}
+{"utterance": "metti sottotitoli", "lang": "it-IT", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "subtitles_on.intent", "machine_generated": true}
+{"utterance": "metti il canale dei cartoni animati", "lang": "it-IT", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "watch.intent", "machine_generated": true}
+{"utterance": "mostra il canale dei cartoni", "lang": "it-IT", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "watch.intent", "machine_generated": true}
+{"utterance": "apri il canale dei film aperti", "lang": "it-IT", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "watch.intent", "machine_generated": true}
+{"utterance": "cosa c'è su archivio tv", "lang": "it-IT", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "whatson.intent", "machine_generated": true}
+{"utterance": "cosa c'è su archivio televisione", "lang": "it-IT", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "whatson.intent", "machine_generated": true}
+{"utterance": "cosa danno su archivio tv", "lang": "it-IT", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "whatson.intent", "machine_generated": true}

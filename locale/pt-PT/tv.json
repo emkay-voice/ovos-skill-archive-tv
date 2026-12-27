@@ -1,0 +1,118 @@
+{
+ "channels": {
+  "cartoons": {
+   "name": "Desenhos animados",
+   "names": [
+    "o canal de desenhos animados",
+    "o canal dos desenhos animados"
+   ]
+  },
+  "openfilms": {
+   "name": "Filmes abertos",
+   "names": [
+    "o canal de filmes abertos",
+    "o canal blender"
+   ]
+  },
+  "animals": {
+   "name": "Animais e natureza",
+   "names": [
+    "o canal de animais",
+    "o canal da natureza"
+   ]
+  },
+  "space": {
+   "name": "O espaço",
+   "names": [
+    "o canal do espaço",
+    "o canal da nasa"
+   ]
+  },
+  "earth": {
+   "name": "A Terra vista do espaço",
+   "names": [
+    "o canal da terra",
+    "o canal do planeta"
+   ]
+  },
+  "howitworks": {
+   "name": "Como funciona",
+   "names": [
+    "o canal de como funciona",
+    "o canal das máquinas"
+   ]
+  },
+  "travel": {
+   "name": "Comboios e aviões",
+   "names": [
+    "o canal dos comboios",
+    "o canal das viagens"
+   ]
+  },
+  "fifties": {
+   "name": "Naqueles anos 50",
+   "names": [
+    "o canal dos anos cinquenta",
+    "o canal dos cinquenta"
+   ]
+  },
+  "future": {
+   "name": "O futuro de antigamente",
+   "names": [
+    "o canal do futuro",
+    "o canal do futuro de antigamente"
+   ]
+  },
+  "slapstick": {
+   "name": "Comédia muda",
+   "names": [
+    "o canal da comédia muda",
+    "o canal do buster keaton"
+   ]
+  },
+  "firstcinema": {
+   "name": "O primeiro cinema",
+   "names": [
+    "o canal do primeiro cinema",
+    "o canal do cinema mudo"
+   ]
+  },
+  "danish": {
+   "name": "Cinema mudo dinamarquês",
+   "names": [
+    "o canal dinamarquês",
+    "o canal do cinema dinamarquês"
+   ]
+  },
+  "christmas": {
+   "name": "Natal",
+   "names": [
+    "o canal de natal",
+    "o canal do natal"
+   ]
+  }
+ },
+ "say": {
+  "on_now": "Em {channel} está a dar {title}. A seguir vem {next}.",
+  "list": "Estes são os canais: {list}.",
+  "and": "e",
+  "not_now": "{channel} não está no ar agora.",
+  "local_only": "Agora não saio deste dispositivo, e o Arquivo TV vai buscar os filmes à internet.",
+  "subtitles_on": "Legendas ligadas.",
+  "subtitles_off": "Legendas desligadas.",
+  "my_language": "Está bem, só filmes na tua língua e filmes sem palavras.",
+  "all_languages": "Está bem, filmes em todas as línguas."
+ },
+ "screen": {
+  "source": "Do Internet Archive",
+  "cant": "Agora não é possível ir buscar este filme.",
+  "next": "Canal seguinte",
+  "upnext": "A seguir",
+  "sound": "Toca para ouvir",
+  "guide": "Agora no ar",
+  "prev": "Canal anterior",
+  "subs": "Legendas",
+  "mute": "Tirar o som",
+  "listen": "Fala comigo"
+ }
+}

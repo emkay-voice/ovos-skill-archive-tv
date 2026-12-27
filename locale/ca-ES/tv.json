@@ -1,0 +1,118 @@
+{
+ "channels": {
+  "cartoons": {
+   "name": "Dibuixos animats",
+   "names": [
+    "el canal de dibuixos animats",
+    "el canal de dibuixos"
+   ]
+  },
+  "openfilms": {
+   "name": "Pel·lícules obertes",
+   "names": [
+    "el canal de pel·lícules obertes",
+    "el canal blender"
+   ]
+  },
+  "animals": {
+   "name": "Animals i natura",
+   "names": [
+    "el canal d'animals",
+    "el canal de natura"
+   ]
+  },
+  "space": {
+   "name": "L'espai",
+   "names": [
+    "el canal de l'espai",
+    "el canal de la nasa"
+   ]
+  },
+  "earth": {
+   "name": "La Terra des de l'espai",
+   "names": [
+    "el canal de la terra",
+    "el canal del planeta"
+   ]
+  },
+  "howitworks": {
+   "name": "Com funciona",
+   "names": [
+    "el canal de com funciona",
+    "el canal de màquines"
+   ]
+  },
+  "travel": {
+   "name": "Trens i avions",
+   "names": [
+    "el canal de trens",
+    "el canal de viatges"
+   ]
+  },
+  "fifties": {
+   "name": "Aquells anys 50",
+   "names": [
+    "el canal dels anys cinquanta",
+    "el canal dels cinquanta"
+   ]
+  },
+  "future": {
+   "name": "El futur que imaginaven",
+   "names": [
+    "el canal del futur",
+    "el canal del futur antic"
+   ]
+  },
+  "slapstick": {
+   "name": "Comèdia muda",
+   "names": [
+    "el canal de comèdia muda",
+    "el canal de buster keaton"
+   ]
+  },
+  "firstcinema": {
+   "name": "El primer cinema",
+   "names": [
+    "el canal del primer cinema",
+    "el canal de cinema mut"
+   ]
+  },
+  "danish": {
+   "name": "Cinema mut danès",
+   "names": [
+    "el canal danès",
+    "el canal de cinema danès"
+   ]
+  },
+  "christmas": {
+   "name": "Nadal",
+   "names": [
+    "el canal de nadal",
+    "el canal nadalenc"
+   ]
+  }
+ },
+ "say": {
+  "on_now": "A {channel} fan {title}. Després ve {next}.",
+  "list": "Aquests són els canals: {list}.",
+  "and": "i",
+  "not_now": "{channel} no emet ara.",
+  "local_only": "Ara no surto d'aquest dispositiu, i Arxiu TV porta les pel·lícules d'internet.",
+  "subtitles_on": "Subtítols activats.",
+  "subtitles_off": "Subtítols desactivats.",
+  "my_language": "D'acord, només pel·lícules en la teva llengua i pel·lícules sense paraules.",
+  "all_languages": "D'acord, pel·lícules en totes les llengües."
+ },
+ "screen": {
+  "source": "De l'Internet Archive",
+  "cant": "Ara no es pot portar aquesta pel·lícula.",
+  "next": "Canal següent",
+  "upnext": "Després",
+  "sound": "Toca per sentir-ho",
+  "guide": "Ara en emissió",
+  "prev": "Canal anterior",
+  "subs": "Subtítols",
+  "mute": "Treu el so",
+  "listen": "Parla'm"
+ }
+}

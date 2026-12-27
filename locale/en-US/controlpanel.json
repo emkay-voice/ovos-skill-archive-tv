@@ -1,0 +1,17 @@
+{
+ "archive_tv.title": "Archive TV",
+ "archive_tv.intro": "Old television with channels, from the Internet Archive. The films are chosen by hand and free to show. They come straight from archive.org, which then sees this device's internet address.",
+ "archive_tv.channels": "Channels on now",
+ "archive_tv.watch": "Watch",
+ "archive_tv.shown": "It is on the screen.",
+ "archive_tv.off": "Turn off",
+ "archive_tv.settings": "Settings",
+ "archive_tv.languages": "Films in these languages",
+ "archive_tv.all": "All languages",
+ "archive_tv.mine": "My language, and films without words",
+ "archive_tv.none": "Only films without words",
+ "archive_tv.subtitles": "Show subtitles",
+ "archive_tv.subtitles_hint": "They are made by machine, in English. Some browsers can translate them on the device.",
+ "archive_tv.older": "Also show films for about 12 years and up",
+ "archive_tv.now": "Now: {now}"
+}

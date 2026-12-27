@@ -1,0 +1,118 @@
+{
+ "channels": {
+  "cartoons": {
+   "name": "Marrazki bizidunak",
+   "names": [
+    "marrazki bizidunen kanala",
+    "marrazkien kanala"
+   ]
+  },
+  "openfilms": {
+   "name": "Film irekiak",
+   "names": [
+    "film irekien kanala",
+    "blender kanala"
+   ]
+  },
+  "animals": {
+   "name": "Animaliak eta natura",
+   "names": [
+    "animalien kanala",
+    "naturaren kanala"
+   ]
+  },
+  "space": {
+   "name": "Espazioa",
+   "names": [
+    "espazioaren kanala",
+    "nasaren kanala"
+   ]
+  },
+  "earth": {
+   "name": "Lurra espaziotik",
+   "names": [
+    "lurraren kanala",
+    "planetaren kanala"
+   ]
+  },
+  "howitworks": {
+   "name": "Nola dabilen",
+   "names": [
+    "makinen kanala",
+    "nola dabilen kanala"
+   ]
+  },
+  "travel": {
+   "name": "Trenak eta hegazkinak",
+   "names": [
+    "trenen kanala",
+    "bidaien kanala"
+   ]
+  },
+  "fifties": {
+   "name": "50eko urteetan",
+   "names": [
+    "berrogeita hamarreko urteen kanala",
+    "berrogeita hamarren kanala"
+   ]
+  },
+  "future": {
+   "name": "Garai bateko etorkizuna",
+   "names": [
+    "etorkizunaren kanala",
+    "garai bateko etorkizunaren kanala"
+   ]
+  },
+  "slapstick": {
+   "name": "Komedia mutua",
+   "names": [
+    "komedia mutuaren kanala",
+    "buster keaton kanala"
+   ]
+  },
+  "firstcinema": {
+   "name": "Lehen zinema",
+   "names": [
+    "lehen zinemaren kanala",
+    "zinema mutuaren kanala"
+   ]
+  },
+  "danish": {
+   "name": "Danimarkako film mutuak",
+   "names": [
+    "danimarkako kanala",
+    "daniar filmen kanala"
+   ]
+  },
+  "christmas": {
+   "name": "Eguberriak",
+   "names": [
+    "eguberrien kanala",
+    "eguberri filmen kanala"
+   ]
+  }
+ },
+ "say": {
+  "on_now": "{channel} kanalean {title} dago. Gero {next} dator.",
+  "list": "Hauek dira kanalak: {list}.",
+  "and": "eta",
+  "not_now": "{channel} ez da orain ematen ari.",
+  "local_only": "Orain gailu honetan geratzen naiz, eta Artxibo TBk internetetik ekartzen ditu filmak.",
+  "subtitles_on": "Azpitituluak aktibatuta daude.",
+  "subtitles_off": "Azpitituluak desaktibatuta daude.",
+  "my_language": "Ados, zure hizkuntzako filmak eta hitzik gabekoak bakarrik.",
+  "all_languages": "Ados, hizkuntza guztietako filmak."
+ },
+ "screen": {
+  "source": "Internet Archivetik",
+  "cant": "Orain ezin da film hau ekarri.",
+  "next": "Hurrengo kanala",
+  "upnext": "Gero",
+  "sound": "Ukitu soinurako",
+  "guide": "Orain ematen",
+  "prev": "Aurreko kanala",
+  "subs": "Azpitituluak",
+  "mute": "Kendu soinua",
+  "listen": "Hitz egin niri"
+ }
+}

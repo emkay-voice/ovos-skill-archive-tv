@@ -1,0 +1,30 @@
+{"utterance": "toon films in alle talen", "lang": "nl-NL", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "all_languages.intent", "machine_generated": true}
+{"utterance": "archief tv in alle talen", "lang": "nl-NL", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "all_languages.intent", "machine_generated": true}
+{"utterance": "films in alle talen", "lang": "nl-NL", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "all_languages.intent", "machine_generated": true}
+{"utterance": "welke zenders heeft archief tv", "lang": "nl-NL", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "welke zenders zijn er op archief tv", "lang": "nl-NL", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "noem de zenders van archief tv", "lang": "nl-NL", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "toon alleen films in mijn taal", "lang": "nl-NL", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "my_language.intent", "machine_generated": true}
+{"utterance": "archief tv alleen in mijn taal", "lang": "nl-NL", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "my_language.intent", "machine_generated": true}
+{"utterance": "alleen films die ik begrijp", "lang": "nl-NL", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "my_language.intent", "machine_generated": true}
+{"utterance": "volgende zender", "lang": "nl-NL", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "next.intent", "machine_generated": true}
+{"utterance": "ga naar de volgende zender", "lang": "nl-NL", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "next.intent", "machine_generated": true}
+{"utterance": "verander van zender", "lang": "nl-NL", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "next.intent", "machine_generated": true}
+{"utterance": "vorige zender", "lang": "nl-NL", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "previous.intent", "machine_generated": true}
+{"utterance": "ga naar de vorige zender", "lang": "nl-NL", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "previous.intent", "machine_generated": true}
+{"utterance": "een zender terug", "lang": "nl-NL", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "previous.intent", "machine_generated": true}
+{"utterance": "toon archief tv", "lang": "nl-NL", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "start.intent", "machine_generated": true}
+{"utterance": "open archief televisie", "lang": "nl-NL", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "start.intent", "machine_generated": true}
+{"utterance": "start archief tv", "lang": "nl-NL", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "start.intent", "machine_generated": true}
+{"utterance": "zet de ondertiteling uit", "lang": "nl-NL", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "subtitles_off.intent", "machine_generated": true}
+{"utterance": "zet ondertiteling uit", "lang": "nl-NL", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "subtitles_off.intent", "machine_generated": true}
+{"utterance": "ondertiteling uit", "lang": "nl-NL", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "subtitles_off.intent", "machine_generated": true}
+{"utterance": "zet de ondertiteling aan", "lang": "nl-NL", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "subtitles_on.intent", "machine_generated": true}
+{"utterance": "zet ondertiteling aan", "lang": "nl-NL", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "subtitles_on.intent", "machine_generated": true}
+{"utterance": "ondertiteling aan", "lang": "nl-NL", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "subtitles_on.intent", "machine_generated": true}
+{"utterance": "toon de tekenfilmzender", "lang": "nl-NL", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "watch.intent", "machine_generated": true}
+{"utterance": "open de zender met tekenfilms", "lang": "nl-NL", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "watch.intent", "machine_generated": true}
+{"utterance": "bekijk de zender met open films", "lang": "nl-NL", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "watch.intent", "machine_generated": true}
+{"utterance": "wat is er op archief tv", "lang": "nl-NL", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "whatson.intent", "machine_generated": true}
+{"utterance": "wat is er op archief televisie", "lang": "nl-NL", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "whatson.intent", "machine_generated": true}
+{"utterance": "wat komt er op archief tv", "lang": "nl-NL", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "whatson.intent", "machine_generated": true}

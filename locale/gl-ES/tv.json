@@ -1,0 +1,118 @@
+{
+ "channels": {
+  "cartoons": {
+   "name": "Debuxos animados",
+   "names": [
+    "a canle de debuxos animados",
+    "a canle de debuxos"
+   ]
+  },
+  "openfilms": {
+   "name": "Películas abertas",
+   "names": [
+    "a canle de películas abertas",
+    "a canle blender"
+   ]
+  },
+  "animals": {
+   "name": "Animais e natureza",
+   "names": [
+    "a canle de animais",
+    "a canle de natureza"
+   ]
+  },
+  "space": {
+   "name": "O espazo",
+   "names": [
+    "a canle do espazo",
+    "a canle da nasa"
+   ]
+  },
+  "earth": {
+   "name": "A Terra desde o espazo",
+   "names": [
+    "a canle da terra",
+    "a canle do planeta"
+   ]
+  },
+  "howitworks": {
+   "name": "Como funciona",
+   "names": [
+    "a canle de como funciona",
+    "a canle de máquinas"
+   ]
+  },
+  "travel": {
+   "name": "Trens e avións",
+   "names": [
+    "a canle de trens",
+    "a canle de viaxes"
+   ]
+  },
+  "fifties": {
+   "name": "Aqueles anos 50",
+   "names": [
+    "a canle dos anos cincuenta",
+    "a canle dos cincuenta"
+   ]
+  },
+  "future": {
+   "name": "O futuro que imaxinaban",
+   "names": [
+    "a canle do futuro",
+    "a canle do futuro antigo"
+   ]
+  },
+  "slapstick": {
+   "name": "Comedia muda",
+   "names": [
+    "a canle de comedia muda",
+    "a canle de buster keaton"
+   ]
+  },
+  "firstcinema": {
+   "name": "O primeiro cine",
+   "names": [
+    "a canle do primeiro cine",
+    "a canle de cine mudo"
+   ]
+  },
+  "danish": {
+   "name": "Cine mudo danés",
+   "names": [
+    "a canle danesa",
+    "a canle de cine danés"
+   ]
+  },
+  "christmas": {
+   "name": "Nadal",
+   "names": [
+    "a canle de nadal",
+    "a canle do nadal"
+   ]
+  }
+ },
+ "say": {
+  "on_now": "En {channel} botan {title}. Despois vén {next}.",
+  "list": "Estas son as canles: {list}.",
+  "and": "e",
+  "not_now": "{channel} non emite agora.",
+  "local_only": "Agora non saio deste dispositivo, e Arquivo TV trae as súas películas de internet.",
+  "subtitles_on": "Subtítulos activados.",
+  "subtitles_off": "Subtítulos desactivados.",
+  "my_language": "Vale, só películas na túa lingua e películas sen palabras.",
+  "all_languages": "Vale, películas en todas as linguas."
+ },
+ "screen": {
+  "source": "Do Internet Archive",
+  "cant": "Agora non se pode traer esta película.",
+  "next": "Canle seguinte",
+  "upnext": "Despois",
+  "sound": "Toca para oír",
+  "guide": "Agora en emisión",
+  "prev": "Canle anterior",
+  "subs": "Subtítulos",
+  "mute": "Quitar o son",
+  "listen": "Fálame"
+ }
+}

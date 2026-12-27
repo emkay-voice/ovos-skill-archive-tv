@@ -1,0 +1,17 @@
+{
+ "archive_tv.title": "Artxibo TB",
+ "archive_tv.intro": "Telebista zaharra kanalekin, Internet Archivetik. Filmak eskuz aukeratuak eta libreak dira. Zuzenean archive.org-etik datoz, eta hark gailu honen internet helbidea ikusten du orduan.",
+ "archive_tv.channels": "Kanalak orain",
+ "archive_tv.watch": "Ikusi",
+ "archive_tv.shown": "Pantailan dago.",
+ "archive_tv.off": "Itzali",
+ "archive_tv.settings": "Ezarpenak",
+ "archive_tv.languages": "Hizkuntza hauetako filmak",
+ "archive_tv.all": "Hizkuntza guztiak",
+ "archive_tv.mine": "Nire hizkuntza eta hitzik gabeko filmak",
+ "archive_tv.none": "Hitzik gabeko filmak bakarrik",
+ "archive_tv.subtitles": "Erakutsi azpitituluak",
+ "archive_tv.subtitles_hint": "Makina batek egiten ditu, ingelesez. Nabigatzaile batzuek gailuan itzul ditzakete.",
+ "archive_tv.older": "Erakutsi 12 urte ingurutik gorako filmak ere",
+ "archive_tv.now": "Orain: {now}"
+}

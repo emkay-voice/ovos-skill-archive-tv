@@ -1,0 +1,25 @@
+{
+ "skill_id": "ovos-skill-archive-tv.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-archive-tv",
+ "package_name": "ovos-skill-archive-tv",
+ "pip_spec": "ovos-skill-archive-tv",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Archief-tv",
+ "description": "Oude televisie met zenders, uit het Internet Archive: tekenfilms, de ruimte, treinen, stomme komedies en de allereerste films. De films zijn met de hand gekozen en vrij te tonen, en elk apparaat toont op hetzelfde moment hetzelfde.",
+ "examples": [
+  "toon de tekenfilmzender",
+  "toon archief tv",
+  "ga naar de ruimtezender",
+  "volgende zender",
+  "wat is er op archief tv",
+  "zet de ondertiteling aan"
+ ],
+ "tags": [
+  "emkay",
+  "televisie",
+  "films",
+  "tekenfilms"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-archive-tv/main/icon.png"
+}

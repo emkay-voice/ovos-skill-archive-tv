@@ -1,0 +1,25 @@
+{
+ "skill_id": "ovos-skill-archive-tv.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-archive-tv",
+ "package_name": "ovos-skill-archive-tv",
+ "pip_spec": "ovos-skill-archive-tv",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Arquivo TV",
+ "description": "Televisão antiga com canais, do Internet Archive: desenhos animados, o espaço, trens, comédia muda e os primeiros filmes de sempre. Os filmes são escolhidos à mão e livres, e todos os dispositivos mostram o mesmo ao mesmo tempo.",
+ "examples": [
+  "coloca o canal de desenhos animados",
+  "coloca arquivo tv",
+  "muda para o canal do espaço",
+  "próximo canal",
+  "o que há no arquivo tv",
+  "ativa as legendas"
+ ],
+ "tags": [
+  "emkay",
+  "televisão",
+  "filmes",
+  "desenhos animados"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-archive-tv/main/icon.png"
+}

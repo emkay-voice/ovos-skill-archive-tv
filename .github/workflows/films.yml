@@ -1,0 +1,21 @@
+# Once a week: is every film still at the Internet Archive? A film that was
+# taken down there makes this fail, and must be taken out of films.json.
+name: Films still there
+
+on:
+  schedule:
+    - cron: "23 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  films:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python tools/check_films.py

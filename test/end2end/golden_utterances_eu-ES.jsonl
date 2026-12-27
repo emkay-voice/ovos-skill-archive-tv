@@ -1,0 +1,30 @@
+{"utterance": "erakutsi hizkuntza guztietako filmak", "lang": "eu-ES", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "all_languages.intent", "machine_generated": true}
+{"utterance": "artxibo telebista hizkuntza guztietan", "lang": "eu-ES", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "all_languages.intent", "machine_generated": true}
+{"utterance": "hizkuntza guztietako filmak", "lang": "eu-ES", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "all_languages.intent", "machine_generated": true}
+{"utterance": "zein kanal ditu artxibo telebistak", "lang": "eu-ES", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "zein kanal daude artxibo telebistan", "lang": "eu-ES", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "esan artxibo telebistaren kanalak", "lang": "eu-ES", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "erakutsi nire hizkuntzako filmak bakarrik", "lang": "eu-ES", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "my_language.intent", "machine_generated": true}
+{"utterance": "artxibo telebista nire hizkuntzan bakarrik", "lang": "eu-ES", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "my_language.intent", "machine_generated": true}
+{"utterance": "ulertzen ditudan filmak bakarrik", "lang": "eu-ES", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "my_language.intent", "machine_generated": true}
+{"utterance": "hurrengo kanala", "lang": "eu-ES", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "next.intent", "machine_generated": true}
+{"utterance": "jarri hurrengo kanala", "lang": "eu-ES", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "next.intent", "machine_generated": true}
+{"utterance": "aldatu kanala", "lang": "eu-ES", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "next.intent", "machine_generated": true}
+{"utterance": "aurreko kanala", "lang": "eu-ES", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "previous.intent", "machine_generated": true}
+{"utterance": "jarri aurreko kanala", "lang": "eu-ES", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "previous.intent", "machine_generated": true}
+{"utterance": "kanal bat atzera", "lang": "eu-ES", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "previous.intent", "machine_generated": true}
+{"utterance": "jarri artxibo tb", "lang": "eu-ES", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "start.intent", "machine_generated": true}
+{"utterance": "erakutsi artxibo telebista", "lang": "eu-ES", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "start.intent", "machine_generated": true}
+{"utterance": "ireki artxibo tb", "lang": "eu-ES", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "start.intent", "machine_generated": true}
+{"utterance": "desaktibatu azpitituluak", "lang": "eu-ES", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "subtitles_off.intent", "machine_generated": true}
+{"utterance": "kendu azpitituluak", "lang": "eu-ES", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "subtitles_off.intent", "machine_generated": true}
+{"utterance": "azpititulurik gabe", "lang": "eu-ES", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "subtitles_off.intent", "machine_generated": true}
+{"utterance": "aktibatu azpitituluak", "lang": "eu-ES", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "subtitles_on.intent", "machine_generated": true}
+{"utterance": "jarri azpitituluak", "lang": "eu-ES", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "subtitles_on.intent", "machine_generated": true}
+{"utterance": "erakutsi azpitituluak", "lang": "eu-ES", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "subtitles_on.intent", "machine_generated": true}
+{"utterance": "jarri marrazki bizidunen kanala", "lang": "eu-ES", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "watch.intent", "machine_generated": true}
+{"utterance": "erakutsi marrazkien kanala", "lang": "eu-ES", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "watch.intent", "machine_generated": true}
+{"utterance": "ireki film irekien kanala", "lang": "eu-ES", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "watch.intent", "machine_generated": true}
+{"utterance": "zer dago artxibo tb", "lang": "eu-ES", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "whatson.intent", "machine_generated": true}
+{"utterance": "zer dago artxibo telebistan", "lang": "eu-ES", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "whatson.intent", "machine_generated": true}
+{"utterance": "zer ematen dute artxibo telebistan", "lang": "eu-ES", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "whatson.intent", "machine_generated": true}

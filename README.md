@@ -1,0 +1,133 @@
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-archive-tv/main/icon.png' card_color='#B71C1C' width='50' height='50' style='vertical-align:bottom'/> Archive TV
+
+Old television with channels: cartoons, space, trains, silent comedy and the first films ever made,
+from the [Internet Archive](https://archive.org). You don't pick a film, you turn on a channel and see
+what is on. Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS with a screen that shows web pages.
+
+This is an alpha.
+
+## Examples
+
+- "Show Archive TV"
+- "Show the cartoon channel", "switch to the space channel"
+- "Next channel", "previous channel"
+- "What is on Archive TV?"
+- "Which channels does Archive TV have?"
+- "Turn on the subtitles", "subtitles off"
+- "Only show films in my language", "show films in all languages"
+- "Stop"
+
+## The channels
+
+| | Channel | |
+|---|---|---|
+| 1 | Cartoons | Felix the Cat, Balloon Land, The Brave Tin Soldier … |
+| 2 | Open films | Big Buck Bunny, Caminandes and more from the Blender studio |
+| 3 | Animals and nature | kittens, birds of prey, volcanoes, a raindrop's journey |
+| 4 | Space | NASA: the Moon, Mars and a tour of the space station |
+| 5 | The Earth from space | calm views from the space station, without sound |
+| 6 | How it works | how a differential, a telephone or a helicopter works, from the 1930s on |
+| 7 | Trains and planes | |
+| 8 | Back in the fifties | how to behave at the table and on a date, in 1950 |
+| 9 | The future, as they saw it | kitchens and motorways of tomorrow, from 1940 to 1964 |
+| 10 | Silent comedy | Buster Keaton |
+| 11 | The first cinema | Méliès, Gertie the Dinosaur, the Lumière factory |
+| 12 | Danish silent films | Himmelskibet, Verdens Undergang, Afgrunden |
+| 13 | Christmas | only from 25 November to 6 January |
+
+Every film is in [docs/films.md](https://github.com/emkay-voice/ovos-skill-archive-tv/blob/main/docs/films.md).
+The old teaching films are fun and tell something about their time – they are no advice about health, manners or safety today.
+
+## How it works
+
+**No server.** What is on is worked out from the clock: each channel shuffles its films for every
+round, but by the round's number and not by chance. Every device with the same settings shows the same
+film at the same moment.
+
+**It steps aside when you talk.** Say the wake word and the television leaves the screen and goes
+quiet, so you can hear and be heard. A few seconds after the conversation it is back, where the film has got to by then.
+"Stop" turns it off; so does music, or a skill that needs the screen for itself.
+
+**On the screen** a tap shows the buttons: channel down and up, what's on, subtitles, sound, and
+one to talk to the assistant. If the browser won't play sound before somebody has touched the
+screen, the film starts without, and a tap gives the sound.
+
+The page needs a screen that shows web pages in `SYSTEM_HtmlFrame`, plays H.264 video and has a
+right clock: Emkay does. A screen without a web view shows nothing from this skill.
+
+## Languages and subtitles
+
+- **The films** are mostly American, so what is said is in English. That is fine for a cartoon – but
+  you can choose *my language, and films without words*, or *only films without words*.
+- **Subtitles**: the Internet Archive has made them by machine, in English, for most of the teaching
+  and advertising films. They have mistakes. In a browser with a translator of its own (`Translator`, in
+  Chrome and Edge on a computer) they are put into your language on the device; tap the
+  subtitles button once, so the browser may fetch the language. Elsewhere they stay English. The cartoons have none.
+- **The skill** speaks Catalan, Danish, Dutch, English, French, Galician, German, Italian, Norwegian
+  (bokmål), Portuguese (Brazil and Portugal), Spanish, Swedish and Basque. Everything except English and
+  Danish is machine translated and not checked by native speakers – corrections are very welcome.
+
+## Settings
+
+In the control panel (Archive TV), which also lists the channels and what each shows now:
+
+- **Films in these languages** – all languages (to begin with), my language and films without words, or only films without words.
+- **Show subtitles** – on to begin with.
+- **Also show films for about 12 years and up** – off to begin with. We looked through stills from every film,
+  not every minute of it, and left out those with racist caricatures that we found. They are still
+  films from another time.
+
+## Why the films are free
+
+Being on the Internet Archive doesn't make a film free: anyone can upload, and what the uploader
+wrote about its licence is not checked. So this skill never searches the archive. It shows only the films in
+[films.json](https://github.com/emkay-voice/ovos-skill-archive-tv/blob/main/films.json), and each says on what ground:
+
+| Ground | |
+|---|---|
+| `cc` | its makers gave it a Creative Commons licence |
+| `gov` | made by the United States government, NASA too |
+| `life` | the people behind it died more than 70 years ago |
+| `us` | an American film whose copyright has run out in the United States: published more than 95 years ago, not renewed, or marked public domain by the archive that holds it. The EU then counts it as free too, by the rule of the shorter term ([directive 2006/116/EC](https://eur-lex.europa.eu/eli/dir/2006/116/oj), article 7) |
+
+- **In Germany** the `us` films are left out: a treaty with the United States from 1892 can keep them protected there.
+  The skill goes by the location in the device's settings.
+- **Silent films** play without sound, since the music people have put to them is often new and not free.
+- For the cartoons, that the copyright was not renewed is what the lists of public-domain cartoons say; we have not looked each one up in the copyright records.
+- This is our best judgement, not legal advice. Think a film shouldn't be here?
+  [Say so](https://github.com/emkay-voice/ovos-skill-archive-tv/issues) and it is taken out.
+
+Archive TV is not made by or connected with the Internet Archive. It is a library that lives on
+[donations](https://archive.org/donate).
+
+## Privacy
+
+The films come straight from archive.org to the screen, so the archive sees the device's internet address and which
+film it plays. Nothing else is sent, and nothing at all until the television is on. When Emkay keeps to the
+device ("local only"), it stays off.
+
+## A new film
+
+Add it to `films.json` with its file, length, ground and why, and to a channel; then run
+`python tools/films_md.py`. `python tools/check_films.py` asks the archive whether every film
+is still there; a workflow does it every Monday.
+
+## Category
+
+**Entertainment**
+
+## Tags
+
+#television #films #cartoons #internetarchive #publicdomain #nasa #emkay
+
+## Questions and ideas
+
+Ask, share an idea or show what you made in [Store & Skills](https://github.com/orgs/emkay-voice/discussions/categories/store-skills) in Emkay's discussions – reading needs no account. Something that doesn't work goes in this repo's [issues](https://github.com/emkay-voice/ovos-skill-archive-tv/issues).
+
+## License
+
+Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
+
+That is the skill. The films are their makers' own: most are in the public domain, and those from the Blender
+studio are shown under Creative Commons Attribution, with their makers' names on the title card and in
+[docs/films.md](https://github.com/emkay-voice/ovos-skill-archive-tv/blob/main/docs/films.md).

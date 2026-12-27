@@ -1,0 +1,59 @@
+# The bus messages this repo sends and hears – read by the Emkay technical manual
+# (emkay.ai/technical-manual), format: github.com/emkay-voice/design/blob/main/guide/bus.md
+
+emits:
+  ovos.archive_tv.hidden:
+    when: the television was turned off (not when it only steps aside while someone talks)
+  ovos.archive_tv.shown:
+    when: the television was turned on, or changed channel by voice or from the control panel
+    data:
+      channel: the channel's id (cartoons, space, howitworks …)
+  ovos.local_only.status:
+    when: the skill starts – asks whether the device keeps to itself
+listens:
+  gui.page.show:
+    does: another skill shows a page – one that keeps the screen turns the television off, any other is waited for
+  ovos.archive_tv.channels:
+    does: 'control panel: the channels on now'
+    group: read
+    reply: "{items: [{id, name, now}], shown: the channel on, or null} – now is the film's title"
+  ovos.archive_tv.hide:
+    does: 'control panel: turns the television off'
+    group: control
+    reply: "{hidden}"
+  ovos.archive_tv.show:
+    does: 'control panel: turns the television on at a channel'
+    group: control
+    data:
+      id: the channel's id
+    reply: "{shown} or {error}"
+  ovos.common_play.player.state:
+    does: turns the television off when OCP starts to play
+  ovos.local_only.changed:
+    does: turns the television off while the device keeps to itself, since its films come from the internet
+    data:
+      enabled: true or false
+  ovos.local_only.status.response:
+    does: the same, as the answer when the skill starts
+    data:
+      enabled: true or false
+  ovos-skill-archive-tv.emkay-voice.channel:
+    does: somebody changed the channel on the screen – "next channel" goes on from there
+    data:
+      channel: the channel's id
+  ovos-skill-archive-tv.emkay-voice.subtitles:
+    does: somebody turned the subtitles on or off on the screen – kept as the setting
+    data:
+      on: true or false
+  recognizer_loop:audio_output_end:
+    does: the assistant is done speaking – the television comes back a little later
+  recognizer_loop:audio_output_start:
+    does: the assistant speaks – the television stays away meanwhile
+  recognizer_loop:record_begin:
+    does: someone talks to the assistant – the television steps aside
+  recognizer_loop:utterance:
+    does: someone talks to the assistant – the television steps aside
+  recognizer_loop:wakeword:
+    does: someone talks to the assistant – the television steps aside
+  speak:
+    does: the assistant says something – the television steps aside

@@ -1,0 +1,118 @@
+{
+ "channels": {
+  "cartoons": {
+   "name": "Zeichentrick",
+   "names": [
+    "den zeichentrickkanal",
+    "den trickfilmkanal"
+   ]
+  },
+  "openfilms": {
+   "name": "Offene Filme",
+   "names": [
+    "den kanal mit offenen filmen",
+    "den blender kanal"
+   ]
+  },
+  "animals": {
+   "name": "Tiere und Natur",
+   "names": [
+    "den tierkanal",
+    "den naturkanal"
+   ]
+  },
+  "space": {
+   "name": "Weltraum",
+   "names": [
+    "den weltraumkanal",
+    "den nasa kanal"
+   ]
+  },
+  "earth": {
+   "name": "Die Erde aus dem All",
+   "names": [
+    "den erdkanal",
+    "den kanal mit der erde"
+   ]
+  },
+  "howitworks": {
+   "name": "So funktioniert das",
+   "names": [
+    "den maschinenkanal",
+    "den technikkanal"
+   ]
+  },
+  "travel": {
+   "name": "Züge und Flugzeuge",
+   "names": [
+    "den zugkanal",
+    "den reisekanal"
+   ]
+  },
+  "fifties": {
+   "name": "Damals in den 50ern",
+   "names": [
+    "den fünfzigerkanal",
+    "den fünfziger jahre kanal"
+   ]
+  },
+  "future": {
+   "name": "Die Zukunft von gestern",
+   "names": [
+    "den zukunftskanal",
+    "den kanal mit der zukunft"
+   ]
+  },
+  "slapstick": {
+   "name": "Stummfilmkomik",
+   "names": [
+    "den komikkanal",
+    "den buster keaton kanal"
+   ]
+  },
+  "firstcinema": {
+   "name": "Das erste Kino",
+   "names": [
+    "den kinokanal",
+    "den stummfilmkanal"
+   ]
+  },
+  "danish": {
+   "name": "Dänische Stummfilme",
+   "names": [
+    "den dänischen kanal",
+    "den kanal mit dänischen filmen"
+   ]
+  },
+  "christmas": {
+   "name": "Weihnachten",
+   "names": [
+    "den weihnachtskanal",
+    "den kanal mit weihnachtsfilmen"
+   ]
+  }
+ },
+ "say": {
+  "on_now": "Auf {channel} läuft {title}. Danach kommt {next}.",
+  "list": "Diese Kanäle laufen: {list}.",
+  "and": "und",
+  "not_now": "{channel} läuft gerade nicht.",
+  "local_only": "Ich bleibe gerade auf diesem Gerät, und Archiv-TV holt seine Filme aus dem Internet.",
+  "subtitles_on": "Die Untertitel sind an.",
+  "subtitles_off": "Die Untertitel sind aus.",
+  "my_language": "Okay, nur Filme in deiner Sprache und Filme ohne Worte.",
+  "all_languages": "Okay, Filme in allen Sprachen."
+ },
+ "screen": {
+  "source": "Aus dem Internet Archive",
+  "cant": "Der Film lässt sich gerade nicht laden.",
+  "next": "Nächster Kanal",
+  "upnext": "Danach",
+  "sound": "Tippen für Ton",
+  "guide": "Das läuft jetzt",
+  "prev": "Vorheriger Kanal",
+  "subs": "Untertitel",
+  "mute": "Ton aus",
+  "listen": "Sprich mit mir"
+ }
+}

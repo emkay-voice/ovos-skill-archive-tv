@@ -1,0 +1,17 @@
+{
+ "archive_tv.title": "Archief-tv",
+ "archive_tv.intro": "Oude televisie met zenders, uit het Internet Archive. De films zijn met de hand gekozen en vrij te tonen. Ze komen rechtstreeks van archive.org, dat dan het internetadres van dit apparaat ziet.",
+ "archive_tv.channels": "Zenders van nu",
+ "archive_tv.watch": "Kijken",
+ "archive_tv.shown": "Het staat op het scherm.",
+ "archive_tv.off": "Uitzetten",
+ "archive_tv.settings": "Instellingen",
+ "archive_tv.languages": "Films in deze talen",
+ "archive_tv.all": "Alle talen",
+ "archive_tv.mine": "Mijn taal en films zonder woorden",
+ "archive_tv.none": "Alleen films zonder woorden",
+ "archive_tv.subtitles": "Ondertiteling tonen",
+ "archive_tv.subtitles_hint": "Die is door een machine gemaakt, in het Engels. Sommige browsers kunnen hem op het apparaat vertalen.",
+ "archive_tv.older": "Toon ook films voor ongeveer 12 jaar en ouder",
+ "archive_tv.now": "Nu: {now}"
+}

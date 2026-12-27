@@ -1,0 +1,17 @@
+{
+ "archive_tv.title": "Archiv-TV",
+ "archive_tv.intro": "Altes Fernsehen mit Kanälen, aus dem Internet Archive. Die Filme sind von Hand ausgewählt und frei. Sie kommen direkt von archive.org, das dabei die Internetadresse dieses Geräts sieht. In Deutschland fehlen viele amerikanische Filme, weil sie hier noch geschützt sein können.",
+ "archive_tv.channels": "Kanäle jetzt",
+ "archive_tv.watch": "Ansehen",
+ "archive_tv.shown": "Es ist auf dem Bildschirm.",
+ "archive_tv.off": "Ausschalten",
+ "archive_tv.settings": "Einstellungen",
+ "archive_tv.languages": "Filme in diesen Sprachen",
+ "archive_tv.all": "Alle Sprachen",
+ "archive_tv.mine": "Meine Sprache und Filme ohne Worte",
+ "archive_tv.none": "Nur Filme ohne Worte",
+ "archive_tv.subtitles": "Untertitel zeigen",
+ "archive_tv.subtitles_hint": "Sie sind maschinell erstellt, auf Englisch. Manche Browser können sie auf dem Gerät übersetzen.",
+ "archive_tv.older": "Auch Filme ab etwa 12 Jahren zeigen",
+ "archive_tv.now": "Jetzt: {now}"
+}

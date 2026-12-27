@@ -1,0 +1,118 @@
+{
+ "channels": {
+  "cartoons": {
+   "name": "Cartoni animati",
+   "names": [
+    "il canale dei cartoni animati",
+    "il canale dei cartoni"
+   ]
+  },
+  "openfilms": {
+   "name": "Film aperti",
+   "names": [
+    "il canale dei film aperti",
+    "il canale blender"
+   ]
+  },
+  "animals": {
+   "name": "Animali e natura",
+   "names": [
+    "il canale degli animali",
+    "il canale della natura"
+   ]
+  },
+  "space": {
+   "name": "Lo spazio",
+   "names": [
+    "il canale dello spazio",
+    "il canale della nasa"
+   ]
+  },
+  "earth": {
+   "name": "La Terra dallo spazio",
+   "names": [
+    "il canale della terra",
+    "il canale del pianeta"
+   ]
+  },
+  "howitworks": {
+   "name": "Come funziona",
+   "names": [
+    "il canale di come funziona",
+    "il canale delle macchine"
+   ]
+  },
+  "travel": {
+   "name": "Treni e aerei",
+   "names": [
+    "il canale dei treni",
+    "il canale dei viaggi"
+   ]
+  },
+  "fifties": {
+   "name": "Quegli anni 50",
+   "names": [
+    "il canale degli anni cinquanta",
+    "il canale dei cinquanta"
+   ]
+  },
+  "future": {
+   "name": "Il futuro di una volta",
+   "names": [
+    "il canale del futuro",
+    "il canale del futuro di una volta"
+   ]
+  },
+  "slapstick": {
+   "name": "Comiche mute",
+   "names": [
+    "il canale delle comiche mute",
+    "il canale di buster keaton"
+   ]
+  },
+  "firstcinema": {
+   "name": "Il primo cinema",
+   "names": [
+    "il canale del primo cinema",
+    "il canale del cinema muto"
+   ]
+  },
+  "danish": {
+   "name": "Cinema muto danese",
+   "names": [
+    "il canale danese",
+    "il canale del cinema danese"
+   ]
+  },
+  "christmas": {
+   "name": "Natale",
+   "names": [
+    "il canale di natale",
+    "il canale natalizio"
+   ]
+  }
+ },
+ "say": {
+  "on_now": "Su {channel} c'è {title}. Dopo arriva {next}.",
+  "list": "Questi sono i canali: {list}.",
+  "and": "e",
+  "not_now": "{channel} ora non trasmette.",
+  "local_only": "Ora non esco da questo dispositivo, e Archivio TV prende i suoi film da internet.",
+  "subtitles_on": "Sottotitoli attivati.",
+  "subtitles_off": "Sottotitoli disattivati.",
+  "my_language": "Va bene, solo film nella tua lingua e film senza parole.",
+  "all_languages": "Va bene, film in tutte le lingue."
+ },
+ "screen": {
+  "source": "Dall'Internet Archive",
+  "cant": "Ora non si può prendere questo film.",
+  "next": "Canale successivo",
+  "upnext": "Dopo",
+  "sound": "Tocca per l'audio",
+  "guide": "In onda ora",
+  "prev": "Canale precedente",
+  "subs": "Sottotitoli",
+  "mute": "Togli l'audio",
+  "listen": "Parlami"
+ }
+}

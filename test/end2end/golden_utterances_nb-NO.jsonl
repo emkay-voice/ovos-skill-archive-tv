@@ -1,0 +1,30 @@
+{"utterance": "vis filmer på alle språk", "lang": "nb-NO", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "all_languages.intent", "machine_generated": true}
+{"utterance": "arkiv tv på alle språk", "lang": "nb-NO", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "all_languages.intent", "machine_generated": true}
+{"utterance": "filmer på alle språk", "lang": "nb-NO", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "all_languages.intent", "machine_generated": true}
+{"utterance": "hvilke kanaler har arkiv tv", "lang": "nb-NO", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "hvilke kanaler er det på arkiv tv", "lang": "nb-NO", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "nevn kanalene på arkiv tv", "lang": "nb-NO", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "vis bare filmer på mitt språk", "lang": "nb-NO", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "my_language.intent", "machine_generated": true}
+{"utterance": "arkiv tv bare på mitt språk", "lang": "nb-NO", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "my_language.intent", "machine_generated": true}
+{"utterance": "bare filmer jeg kan forstå", "lang": "nb-NO", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "my_language.intent", "machine_generated": true}
+{"utterance": "neste kanal", "lang": "nb-NO", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "next.intent", "machine_generated": true}
+{"utterance": "bytt til neste kanal", "lang": "nb-NO", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "next.intent", "machine_generated": true}
+{"utterance": "bytt kanal", "lang": "nb-NO", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "next.intent", "machine_generated": true}
+{"utterance": "forrige kanal", "lang": "nb-NO", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "previous.intent", "machine_generated": true}
+{"utterance": "bytt til forrige kanal", "lang": "nb-NO", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "previous.intent", "machine_generated": true}
+{"utterance": "gå en kanal tilbake", "lang": "nb-NO", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "previous.intent", "machine_generated": true}
+{"utterance": "vis arkiv tv", "lang": "nb-NO", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "start.intent", "machine_generated": true}
+{"utterance": "åpne arkiv fjernsyn", "lang": "nb-NO", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "start.intent", "machine_generated": true}
+{"utterance": "start arkiv tv", "lang": "nb-NO", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "start.intent", "machine_generated": true}
+{"utterance": "slå av undertekster", "lang": "nb-NO", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "subtitles_off.intent", "machine_generated": true}
+{"utterance": "slå av undertekstene", "lang": "nb-NO", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "subtitles_off.intent", "machine_generated": true}
+{"utterance": "skjul undertekstene", "lang": "nb-NO", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "subtitles_off.intent", "machine_generated": true}
+{"utterance": "slå på undertekster", "lang": "nb-NO", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "subtitles_on.intent", "machine_generated": true}
+{"utterance": "slå på undertekstene", "lang": "nb-NO", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "subtitles_on.intent", "machine_generated": true}
+{"utterance": "vis undertekster", "lang": "nb-NO", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "subtitles_on.intent", "machine_generated": true}
+{"utterance": "vis tegnefilmkanalen", "lang": "nb-NO", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "watch.intent", "machine_generated": true}
+{"utterance": "åpne kanalen med tegnefilm", "lang": "nb-NO", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "watch.intent", "machine_generated": true}
+{"utterance": "se kanalen med åpne filmer", "lang": "nb-NO", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "watch.intent", "machine_generated": true}
+{"utterance": "hva er det på arkiv tv", "lang": "nb-NO", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "whatson.intent", "machine_generated": true}
+{"utterance": "hva er det på arkiv fjernsynet", "lang": "nb-NO", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "whatson.intent", "machine_generated": true}
+{"utterance": "hva viser arkiv tv", "lang": "nb-NO", "skill_id": "ovos-skill-archive-tv.emkay-voice", "intent_label": "whatson.intent", "machine_generated": true}

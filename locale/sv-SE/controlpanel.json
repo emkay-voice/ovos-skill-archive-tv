@@ -1,0 +1,17 @@
+{
+ "archive_tv.title": "Arkiv-TV",
+ "archive_tv.intro": "Gammal tv med kanaler, från Internet Archive. Filmerna är valda för hand och fria att visa. De kommer direkt från archive.org, som då ser enhetens internetadress.",
+ "archive_tv.channels": "Kanaler just nu",
+ "archive_tv.watch": "Titta",
+ "archive_tv.shown": "Det är på skärmen.",
+ "archive_tv.off": "Stäng av",
+ "archive_tv.settings": "Inställningar",
+ "archive_tv.languages": "Filmer på de här språken",
+ "archive_tv.all": "Alla språk",
+ "archive_tv.mine": "Mitt språk och filmer utan ord",
+ "archive_tv.none": "Bara filmer utan ord",
+ "archive_tv.subtitles": "Visa undertexter",
+ "archive_tv.subtitles_hint": "De är gjorda av en maskin, på engelska. En del webbläsare kan översätta dem på enheten.",
+ "archive_tv.older": "Visa även filmer från cirka 12 år",
+ "archive_tv.now": "Nu: {now}"
+}

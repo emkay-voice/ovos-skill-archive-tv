@@ -1,0 +1,118 @@
+{
+ "channels": {
+  "cartoons": {
+   "name": "Tecknat",
+   "names": [
+    "den tecknade kanalen",
+    "kanalen med tecknat"
+   ]
+  },
+  "openfilms": {
+   "name": "Öppna filmer",
+   "names": [
+    "kanalen med öppna filmer",
+    "blender kanalen"
+   ]
+  },
+  "animals": {
+   "name": "Djur och natur",
+   "names": [
+    "djurkanalen",
+    "naturkanalen"
+   ]
+  },
+  "space": {
+   "name": "Rymden",
+   "names": [
+    "rymdkanalen",
+    "nasa kanalen"
+   ]
+  },
+  "earth": {
+   "name": "Jorden från rymden",
+   "names": [
+    "jordkanalen",
+    "kanalen med jorden"
+   ]
+  },
+  "howitworks": {
+   "name": "Så fungerar det",
+   "names": [
+    "maskinkanalen",
+    "så fungerar det kanalen"
+   ]
+  },
+  "travel": {
+   "name": "Tåg och flyg",
+   "names": [
+    "tågkanalen",
+    "resekanalen"
+   ]
+  },
+  "fifties": {
+   "name": "På 50-talet",
+   "names": [
+    "femtiotalskanalen",
+    "kanalen med femtiotalet"
+   ]
+  },
+  "future": {
+   "name": "Framtiden, som man trodde",
+   "names": [
+    "framtidskanalen",
+    "kanalen med framtiden"
+   ]
+  },
+  "slapstick": {
+   "name": "Stumfilmskomik",
+   "names": [
+    "komikkanalen",
+    "buster keaton kanalen"
+   ]
+  },
+  "firstcinema": {
+   "name": "Den första biografen",
+   "names": [
+    "biografkanalen",
+    "stumfilmskanalen"
+   ]
+  },
+  "danish": {
+   "name": "Danska stumfilmer",
+   "names": [
+    "den danska kanalen",
+    "kanalen med danska filmer"
+   ]
+  },
+  "christmas": {
+   "name": "Jul",
+   "names": [
+    "julkanalen",
+    "kanalen med julfilmer"
+   ]
+  }
+ },
+ "say": {
+  "on_now": "{channel} visar {title}. Sedan kommer {next}.",
+  "list": "De här kanalerna sänder: {list}.",
+  "and": "och",
+  "not_now": "{channel} sänder inte just nu.",
+  "local_only": "Jag håller mig till den här enheten just nu, och Arkiv-TV hämtar sina filmer på nätet.",
+  "subtitles_on": "Undertexterna är på.",
+  "subtitles_off": "Undertexterna är av.",
+  "my_language": "Okej, bara filmer på ditt språk och filmer utan ord.",
+  "all_languages": "Okej, filmer på alla språk."
+ },
+ "screen": {
+  "source": "Från Internet Archive",
+  "cant": "Filmen kan inte hämtas just nu.",
+  "next": "Nästa kanal",
+  "upnext": "Sedan",
+  "sound": "Tryck för ljud",
+  "guide": "Det här visas nu",
+  "prev": "Föregående kanal",
+  "subs": "Undertexter",
+  "mute": "Ljud av",
+  "listen": "Prata med mig"
+ }
+}

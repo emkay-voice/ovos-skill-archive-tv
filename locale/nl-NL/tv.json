@@ -1,0 +1,118 @@
+{
+ "channels": {
+  "cartoons": {
+   "name": "Tekenfilms",
+   "names": [
+    "de tekenfilmzender",
+    "de zender met tekenfilms"
+   ]
+  },
+  "openfilms": {
+   "name": "Open films",
+   "names": [
+    "de zender met open films",
+    "de blender zender"
+   ]
+  },
+  "animals": {
+   "name": "Dieren en natuur",
+   "names": [
+    "de dierenzender",
+    "de natuurzender"
+   ]
+  },
+  "space": {
+   "name": "De ruimte",
+   "names": [
+    "de ruimtezender",
+    "de nasa zender"
+   ]
+  },
+  "earth": {
+   "name": "De aarde vanuit de ruimte",
+   "names": [
+    "de aardezender",
+    "de zender met de aarde"
+   ]
+  },
+  "howitworks": {
+   "name": "Zo werkt het",
+   "names": [
+    "de machinezender",
+    "de techniekzender"
+   ]
+  },
+  "travel": {
+   "name": "Treinen en vliegtuigen",
+   "names": [
+    "de treinenzender",
+    "de reiszender"
+   ]
+  },
+  "fifties": {
+   "name": "Toen, in de jaren 50",
+   "names": [
+    "de jaren vijftig zender",
+    "de zender van de jaren vijftig"
+   ]
+  },
+  "future": {
+   "name": "De toekomst van toen",
+   "names": [
+    "de toekomstzender",
+    "de zender met de toekomst"
+   ]
+  },
+  "slapstick": {
+   "name": "Stomme komedies",
+   "names": [
+    "de komediezender",
+    "de buster keaton zender"
+   ]
+  },
+  "firstcinema": {
+   "name": "De eerste bioscoop",
+   "names": [
+    "de bioscoopzender",
+    "de stomme film zender"
+   ]
+  },
+  "danish": {
+   "name": "Deense stomme films",
+   "names": [
+    "de deense zender",
+    "de zender met deense films"
+   ]
+  },
+  "christmas": {
+   "name": "Kerst",
+   "names": [
+    "de kerstzender",
+    "de zender met kerstfilms"
+   ]
+  }
+ },
+ "say": {
+  "on_now": "Op {channel} is {title}. Daarna komt {next}.",
+  "list": "Deze zenders zijn er: {list}.",
+  "and": "en",
+  "not_now": "{channel} zendt nu niet uit.",
+  "local_only": "Ik blijf nu op dit apparaat, en Archief-tv haalt zijn films van internet.",
+  "subtitles_on": "De ondertiteling staat aan.",
+  "subtitles_off": "De ondertiteling staat uit.",
+  "my_language": "Oké, alleen films in jouw taal en films zonder woorden.",
+  "all_languages": "Oké, films in alle talen."
+ },
+ "screen": {
+  "source": "Uit het Internet Archive",
+  "cant": "Deze film kan nu niet worden opgehaald.",
+  "next": "Volgende zender",
+  "upnext": "Daarna",
+  "sound": "Tik voor geluid",
+  "guide": "Nu te zien",
+  "prev": "Vorige zender",
+  "subs": "Ondertiteling",
+  "mute": "Geluid uit",
+  "listen": "Praat met mij"
+ }
+}

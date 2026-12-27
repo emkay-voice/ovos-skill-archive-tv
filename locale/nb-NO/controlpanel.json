@@ -1,0 +1,17 @@
+{
+ "archive_tv.title": "Arkiv-TV",
+ "archive_tv.intro": "Gammelt fjernsyn med kanaler, fra Internet Archive. Filmene er valgt for hånd og frie å vise. De kommer rett fra archive.org, som da ser enhetens internettadresse.",
+ "archive_tv.channels": "Kanaler akkurat nå",
+ "archive_tv.watch": "Se",
+ "archive_tv.shown": "Det er på skjermen.",
+ "archive_tv.off": "Slå av",
+ "archive_tv.settings": "Innstillinger",
+ "archive_tv.languages": "Filmer på disse språkene",
+ "archive_tv.all": "Alle språk",
+ "archive_tv.mine": "Mitt språk og filmer uten ord",
+ "archive_tv.none": "Bare filmer uten ord",
+ "archive_tv.subtitles": "Vis undertekster",
+ "archive_tv.subtitles_hint": "De er laget av en maskin, på engelsk. Noen nettlesere kan oversette dem på enheten.",
+ "archive_tv.older": "Vis også filmer for ca. 12 år og oppover",
+ "archive_tv.now": "Nå: {now}"
+}

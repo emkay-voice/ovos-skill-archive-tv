@@ -1,0 +1,118 @@
+{
+ "channels": {
+  "cartoons": {
+   "name": "Dessins animés",
+   "names": [
+    "la chaîne des dessins animés",
+    "la chaîne de dessins animés"
+   ]
+  },
+  "openfilms": {
+   "name": "Films ouverts",
+   "names": [
+    "la chaîne des films ouverts",
+    "la chaîne blender"
+   ]
+  },
+  "animals": {
+   "name": "Animaux et nature",
+   "names": [
+    "la chaîne des animaux",
+    "la chaîne nature"
+   ]
+  },
+  "space": {
+   "name": "L'espace",
+   "names": [
+    "la chaîne de l'espace",
+    "la chaîne de la nasa"
+   ]
+  },
+  "earth": {
+   "name": "La Terre vue de l'espace",
+   "names": [
+    "la chaîne de la terre",
+    "la chaîne de la planète"
+   ]
+  },
+  "howitworks": {
+   "name": "Comment ça marche",
+   "names": [
+    "la chaîne comment ça marche",
+    "la chaîne des machines"
+   ]
+  },
+  "travel": {
+   "name": "Trains et avions",
+   "names": [
+    "la chaîne des trains",
+    "la chaîne des voyages"
+   ]
+  },
+  "fifties": {
+   "name": "Dans les années 50",
+   "names": [
+    "la chaîne des années cinquante",
+    "la chaîne années cinquante"
+   ]
+  },
+  "future": {
+   "name": "Le futur d'autrefois",
+   "names": [
+    "la chaîne du futur",
+    "la chaîne du futur d'autrefois"
+   ]
+  },
+  "slapstick": {
+   "name": "Comique muet",
+   "names": [
+    "la chaîne du comique muet",
+    "la chaîne buster keaton"
+   ]
+  },
+  "firstcinema": {
+   "name": "Le premier cinéma",
+   "names": [
+    "la chaîne du premier cinéma",
+    "la chaîne du cinéma muet"
+   ]
+  },
+  "danish": {
+   "name": "Films muets danois",
+   "names": [
+    "la chaîne danoise",
+    "la chaîne des films danois"
+   ]
+  },
+  "christmas": {
+   "name": "Noël",
+   "names": [
+    "la chaîne de noël",
+    "la chaîne des films de noël"
+   ]
+  }
+ },
+ "say": {
+  "on_now": "Sur {channel}, il y a {title}. Ensuite vient {next}.",
+  "list": "Voici les chaînes : {list}.",
+  "and": "et",
+  "not_now": "{channel} n'émet pas en ce moment.",
+  "local_only": "Je reste sur cet appareil pour le moment, et Archives TV va chercher ses films sur internet.",
+  "subtitles_on": "Les sous-titres sont activés.",
+  "subtitles_off": "Les sous-titres sont désactivés.",
+  "my_language": "D'accord, seulement des films dans ta langue et des films sans paroles.",
+  "all_languages": "D'accord, des films dans toutes les langues."
+ },
+ "screen": {
+  "source": "De l'Internet Archive",
+  "cant": "Impossible de charger ce film pour le moment.",
+  "next": "Chaîne suivante",
+  "upnext": "Ensuite",
+  "sound": "Touche pour le son",
+  "guide": "En ce moment",
+  "prev": "Chaîne précédente",
+  "subs": "Sous-titres",
+  "mute": "Couper le son",
+  "listen": "Parle-moi"
+ }
+}

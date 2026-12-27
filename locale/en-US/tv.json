@@ -1,0 +1,118 @@
+{
+ "channels": {
+  "cartoons": {
+   "name": "Cartoons",
+   "names": [
+    "the cartoon channel",
+    "the cartoons channel"
+   ]
+  },
+  "openfilms": {
+   "name": "Open films",
+   "names": [
+    "the open film channel",
+    "the blender channel"
+   ]
+  },
+  "animals": {
+   "name": "Animals and nature",
+   "names": [
+    "the animal channel",
+    "the nature channel"
+   ]
+  },
+  "space": {
+   "name": "Space",
+   "names": [
+    "the space channel",
+    "the nasa channel"
+   ]
+  },
+  "earth": {
+   "name": "The Earth from space",
+   "names": [
+    "the earth channel",
+    "the earth from space channel"
+   ]
+  },
+  "howitworks": {
+   "name": "How it works",
+   "names": [
+    "the how it works channel",
+    "the machine channel"
+   ]
+  },
+  "travel": {
+   "name": "Trains and planes",
+   "names": [
+    "the train channel",
+    "the travel channel"
+   ]
+  },
+  "fifties": {
+   "name": "Back in the fifties",
+   "names": [
+    "the fifties channel",
+    "the nineteen fifties channel"
+   ]
+  },
+  "future": {
+   "name": "The future, as they saw it",
+   "names": [
+    "the future channel",
+    "the retro future channel"
+   ]
+  },
+  "slapstick": {
+   "name": "Silent comedy",
+   "names": [
+    "the silent comedy channel",
+    "the buster keaton channel"
+   ]
+  },
+  "firstcinema": {
+   "name": "The first cinema",
+   "names": [
+    "the first cinema channel",
+    "the silent film channel"
+   ]
+  },
+  "danish": {
+   "name": "Danish silent films",
+   "names": [
+    "the danish channel",
+    "the danish film channel"
+   ]
+  },
+  "christmas": {
+   "name": "Christmas",
+   "names": [
+    "the christmas channel",
+    "the christmas film channel"
+   ]
+  }
+ },
+ "say": {
+  "on_now": "{channel} is showing {title}. Next is {next}.",
+  "list": "These channels are on: {list}.",
+  "and": "and",
+  "not_now": "{channel} is not on right now.",
+  "local_only": "I am keeping to this device right now, and Archive TV gets its films from the internet.",
+  "subtitles_on": "Subtitles are on.",
+  "subtitles_off": "Subtitles are off.",
+  "my_language": "Okay, only films in your language, and films without words.",
+  "all_languages": "Okay, films in all languages."
+ },
+ "screen": {
+  "source": "From the Internet Archive",
+  "cant": "This film can't be fetched right now.",
+  "next": "Next channel",
+  "upnext": "Next",
+  "sound": "Tap for sound",
+  "guide": "What's on",
+  "prev": "Previous channel",
+  "subs": "Subtitles",
+  "mute": "Sound off",
+  "listen": "Talk to me"
+ }
+}

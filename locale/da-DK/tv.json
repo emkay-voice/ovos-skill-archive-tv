@@ -1,0 +1,118 @@
+{
+ "channels": {
+  "cartoons": {
+   "name": "Tegnefilm",
+   "names": [
+    "tegnefilmskanalen",
+    "kanalen med tegnefilm"
+   ]
+  },
+  "openfilms": {
+   "name": "Åbne film",
+   "names": [
+    "kanalen med åbne film",
+    "blender kanalen"
+   ]
+  },
+  "animals": {
+   "name": "Dyr og natur",
+   "names": [
+    "dyrekanalen",
+    "naturkanalen"
+   ]
+  },
+  "space": {
+   "name": "Rummet",
+   "names": [
+    "rumkanalen",
+    "nasa kanalen"
+   ]
+  },
+  "earth": {
+   "name": "Jorden set fra rummet",
+   "names": [
+    "jordkanalen",
+    "kanalen med jorden"
+   ]
+  },
+  "howitworks": {
+   "name": "Sådan virker det",
+   "names": [
+    "maskinkanalen",
+    "sådan virker det kanalen"
+   ]
+  },
+  "travel": {
+   "name": "Tog og fly",
+   "names": [
+    "togkanalen",
+    "rejsekanalen"
+   ]
+  },
+  "fifties": {
+   "name": "Dengang i 50'erne",
+   "names": [
+    "halvtredserkanalen",
+    "kanalen med halvtredserne"
+   ]
+  },
+  "future": {
+   "name": "Fremtiden, som de troede",
+   "names": [
+    "fremtidskanalen",
+    "kanalen med fremtiden"
+   ]
+  },
+  "slapstick": {
+   "name": "Stumfilmskomik",
+   "names": [
+    "komikkanalen",
+    "buster keaton kanalen"
+   ]
+  },
+  "firstcinema": {
+   "name": "Den første biograf",
+   "names": [
+    "biografkanalen",
+    "stumfilmskanalen"
+   ]
+  },
+  "danish": {
+   "name": "Danske stumfilm",
+   "names": [
+    "den danske kanal",
+    "kanalen med danske film"
+   ]
+  },
+  "christmas": {
+   "name": "Jul",
+   "names": [
+    "julekanalen",
+    "kanalen med julefilm"
+   ]
+  }
+ },
+ "say": {
+  "on_now": "{channel} viser {title}. Bagefter kommer {next}.",
+  "list": "Der er de her kanaler: {list}.",
+  "and": "og",
+  "not_now": "{channel} sender ikke lige nu.",
+  "local_only": "Jeg holder mig til denne enhed lige nu, og Arkiv-TV henter sine film på nettet.",
+  "subtitles_on": "Underteksterne er slået til.",
+  "subtitles_off": "Underteksterne er slået fra.",
+  "my_language": "Okay, kun film på dit sprog og film uden ord.",
+  "all_languages": "Okay, film på alle sprog."
+ },
+ "screen": {
+  "source": "Fra Internet Archive",
+  "cant": "Filmen kan ikke hentes lige nu.",
+  "next": "Næste kanal",
+  "upnext": "Bagefter",
+  "sound": "Tryk for lyd",
+  "guide": "Det sender vi nu",
+  "prev": "Forrige kanal",
+  "subs": "Undertekster",
+  "mute": "Lyd fra",
+  "listen": "Tal til mig"
+ }
+}

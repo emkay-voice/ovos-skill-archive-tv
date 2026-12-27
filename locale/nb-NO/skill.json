@@ -1,0 +1,25 @@
+{
+ "skill_id": "ovos-skill-archive-tv.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-archive-tv",
+ "package_name": "ovos-skill-archive-tv",
+ "pip_spec": "ovos-skill-archive-tv",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Arkiv-TV",
+ "description": "Gammelt fjernsyn med kanaler, fra Internet Archive: tegnefilm, verdensrommet, tog, stumfilmkomikk og de første filmene som ble laget. Filmene er valgt for hånd og frie å vise, og alle enheter viser det samme til samme tid.",
+ "examples": [
+  "vis tegnefilmkanalen",
+  "vis arkiv tv",
+  "bytt til romkanalen",
+  "neste kanal",
+  "hva er det på arkiv tv",
+  "slå på undertekster"
+ ],
+ "tags": [
+  "emkay",
+  "fjernsyn",
+  "film",
+  "tegnefilm"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-archive-tv/main/icon.png"
+}

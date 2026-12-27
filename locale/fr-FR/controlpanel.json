@@ -1,0 +1,17 @@
+{
+ "archive_tv.title": "Archives TV",
+ "archive_tv.intro": "Une vieille télévision avec des chaînes, tirée de l'Internet Archive. Les films sont choisis à la main et libres. Ils viennent directement d'archive.org, qui voit alors l'adresse internet de cet appareil.",
+ "archive_tv.channels": "Chaînes en ce moment",
+ "archive_tv.watch": "Regarder",
+ "archive_tv.shown": "C'est à l'écran.",
+ "archive_tv.off": "Éteindre",
+ "archive_tv.settings": "Réglages",
+ "archive_tv.languages": "Films dans ces langues",
+ "archive_tv.all": "Toutes les langues",
+ "archive_tv.mine": "Ma langue et les films sans paroles",
+ "archive_tv.none": "Seulement les films sans paroles",
+ "archive_tv.subtitles": "Afficher les sous-titres",
+ "archive_tv.subtitles_hint": "Ils sont faits par une machine, en anglais. Certains navigateurs peuvent les traduire sur l'appareil.",
+ "archive_tv.older": "Montrer aussi des films à partir de 12 ans environ",
+ "archive_tv.now": "Maintenant : {now}"
+}

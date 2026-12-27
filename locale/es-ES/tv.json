@@ -1,0 +1,118 @@
+{
+ "channels": {
+  "cartoons": {
+   "name": "Dibujos animados",
+   "names": [
+    "el canal de dibujos animados",
+    "el canal de dibujos"
+   ]
+  },
+  "openfilms": {
+   "name": "Películas abiertas",
+   "names": [
+    "el canal de películas abiertas",
+    "el canal blender"
+   ]
+  },
+  "animals": {
+   "name": "Animales y naturaleza",
+   "names": [
+    "el canal de animales",
+    "el canal de naturaleza"
+   ]
+  },
+  "space": {
+   "name": "El espacio",
+   "names": [
+    "el canal del espacio",
+    "el canal de la nasa"
+   ]
+  },
+  "earth": {
+   "name": "La Tierra desde el espacio",
+   "names": [
+    "el canal de la tierra",
+    "el canal del planeta"
+   ]
+  },
+  "howitworks": {
+   "name": "Cómo funciona",
+   "names": [
+    "el canal de cómo funciona",
+    "el canal de máquinas"
+   ]
+  },
+  "travel": {
+   "name": "Trenes y aviones",
+   "names": [
+    "el canal de trenes",
+    "el canal de viajes"
+   ]
+  },
+  "fifties": {
+   "name": "Aquellos años 50",
+   "names": [
+    "el canal de los años cincuenta",
+    "el canal de los cincuenta"
+   ]
+  },
+  "future": {
+   "name": "El futuro que imaginaban",
+   "names": [
+    "el canal del futuro",
+    "el canal del futuro antiguo"
+   ]
+  },
+  "slapstick": {
+   "name": "Comedia muda",
+   "names": [
+    "el canal de comedia muda",
+    "el canal de buster keaton"
+   ]
+  },
+  "firstcinema": {
+   "name": "El primer cine",
+   "names": [
+    "el canal del primer cine",
+    "el canal de cine mudo"
+   ]
+  },
+  "danish": {
+   "name": "Cine mudo danés",
+   "names": [
+    "el canal danés",
+    "el canal de cine danés"
+   ]
+  },
+  "christmas": {
+   "name": "Navidad",
+   "names": [
+    "el canal de navidad",
+    "el canal navideño"
+   ]
+  }
+ },
+ "say": {
+  "on_now": "En {channel} ponen {title}. Después viene {next}.",
+  "list": "Estos son los canales: {list}.",
+  "and": "y",
+  "not_now": "{channel} no emite ahora.",
+  "local_only": "Ahora no salgo de este dispositivo, y Archivo TV trae sus películas de internet.",
+  "subtitles_on": "Subtítulos activados.",
+  "subtitles_off": "Subtítulos desactivados.",
+  "my_language": "Vale, solo películas en tu idioma y películas sin palabras.",
+  "all_languages": "Vale, películas en todos los idiomas."
+ },
+ "screen": {
+  "source": "Del Internet Archive",
+  "cant": "Ahora no se puede traer esta película.",
+  "next": "Canal siguiente",
+  "upnext": "Después",
+  "sound": "Toca para oír",
+  "guide": "Ahora en emisión",
+  "prev": "Canal anterior",
+  "subs": "Subtítulos",
+  "mute": "Quitar el sonido",
+  "listen": "Háblame"
+ }
+}
