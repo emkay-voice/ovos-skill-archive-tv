@@ -39,7 +39,7 @@ def _fields(text):
 @pytest.mark.parametrize("lang", LANGS)
 def test_texts(lang):
     english, texts = load(EN / "tv.json"), load(ROOT / "locale" / lang / "tv.json")
-    assert list(texts["channels"]) == list(catalogue.CHANNELS)
+    assert list(texts["channels"]) == list(catalogue.CHANNELS) + ["own"]
     for part in ("say", "screen"):
         assert set(texts[part]) == set(english[part])
         for key, text in english[part].items():
@@ -79,4 +79,11 @@ def test_skill_json(lang):
 def test_control_panel_texts(lang):
     page = (ROOT / "controlpanel.json").read_text(encoding="utf-8")
     wanted = set(re.findall(r'"(archive_tv\.[\w]+)"', page))
+    # and those an answer to the page names
+    wanted |= {f"archive_tv.own_{e}" for e in ("bad", "must", "none", "failed")}
     assert wanted == set(load(ROOT / "locale" / lang / "controlpanel.json"))
+
+
+def test_the_control_panel_takes_the_page():
+    # the panel's rule for a page's id (docs/controlpanel.schema.json); a page that breaks it is not shown
+    assert re.fullmatch(r"[a-z0-9][a-z0-9-]{0,63}", load(ROOT / "controlpanel.json")["id"])

@@ -90,6 +90,13 @@
     "a canle de nadal",
     "a canle do nadal"
    ]
+  },
+  "own": {
+   "name": "As miñas películas",
+   "names": [
+    "a canle das miñas películas",
+    "a miña propia canle"
+   ]
   }
  },
  "say": {
@@ -113,6 +120,7 @@
   "prev": "Canle anterior",
   "subs": "Subtítulos",
   "mute": "Quitar o son",
-  "listen": "Fálame"
+  "listen": "Fálame",
+  "own": "Engadida por ti"
  }
 }

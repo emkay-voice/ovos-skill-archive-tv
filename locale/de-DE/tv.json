@@ -90,6 +90,13 @@
     "den weihnachtskanal",
     "den kanal mit weihnachtsfilmen"
    ]
+  },
+  "own": {
+   "name": "Meine Filme",
+   "names": [
+    "den kanal mit meinen filmen",
+    "meinen eigenen kanal"
+   ]
   }
  },
  "say": {
@@ -113,6 +120,7 @@
   "prev": "Vorheriger Kanal",
   "subs": "Untertitel",
   "mute": "Ton aus",
-  "listen": "Sprich mit mir"
+  "listen": "Sprich mit mir",
+  "own": "Von dir hinzugefügt"
  }
 }

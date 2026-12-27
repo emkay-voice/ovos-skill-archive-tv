@@ -90,6 +90,13 @@
     "la chaîne de noël",
     "la chaîne des films de noël"
    ]
+  },
+  "own": {
+   "name": "Mes films",
+   "names": [
+    "la chaîne de mes films",
+    "ma propre chaîne"
+   ]
   }
  },
  "say": {
@@ -113,6 +120,7 @@
   "prev": "Chaîne précédente",
   "subs": "Sous-titres",
   "mute": "Couper le son",
-  "listen": "Parle-moi"
+  "listen": "Parle-moi",
+  "own": "Ajouté par toi"
  }
 }

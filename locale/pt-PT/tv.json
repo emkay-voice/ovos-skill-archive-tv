@@ -90,6 +90,13 @@
     "o canal de natal",
     "o canal do natal"
    ]
+  },
+  "own": {
+   "name": "Os meus filmes",
+   "names": [
+    "o canal dos meus filmes",
+    "o meu próprio canal"
+   ]
   }
  },
  "say": {
@@ -113,6 +120,7 @@
   "prev": "Canal anterior",
   "subs": "Legendas",
   "mute": "Tirar o som",
-  "listen": "Fala comigo"
+  "listen": "Fala comigo",
+  "own": "Adicionado por ti"
  }
 }

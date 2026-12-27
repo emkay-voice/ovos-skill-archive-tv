@@ -35,17 +35,20 @@ from ovos_utils.process_utils import RuntimeRequirements
 from ovos_workshop.decorators import intent_handler
 from ovos_workshop.skills import OVOSSkill
 
-from . import catalogue, schedule
+from . import catalogue, own, schedule
 
 BUS = "ovos.archive_tv."
 DEFAULTS = {
     "languages": "all",     # catalogue.LANGUAGES
     "subtitles": True,
     "older": False,         # also films for about 12 years and up
+    "own": [],              # the user's own films, as own.read gives them
 }
 #: the page gets what is on this far ahead, and a new page before it runs out (seconds)
 AHEAD = 12 * 3600
 RENEW = 11 * 3600
+#: the channel with the user's own films
+OWN = "own"
 #: after someone has spoken, the television comes back when it has been quiet this long (seconds)
 QUIET = 8
 #: what someone talking to the assistant sounds like on the bus
@@ -90,7 +93,10 @@ class ArchiveTVSkill(OVOSSkill):
         self.gui.register_handler("subtitles", self.handle_screen_subtitles)
         for msg_type, handler in (("channels", self.handle_panel_channels),
                                   ("show", self.handle_panel_show),
-                                  ("hide", self.handle_panel_hide)):
+                                  ("hide", self.handle_panel_hide),
+                                  ("own.list", self.handle_panel_own),
+                                  ("own.add", self.handle_panel_own_add),
+                                  ("own.remove", self.handle_panel_own_remove)):
             self.add_event(BUS + msg_type, handler)
         self.bus.emit(Message("ovos.local_only.status"))
 
@@ -131,14 +137,29 @@ class ArchiveTVSkill(OVOSSkill):
 
     def _lineup(self):
         today = datetime.datetime.fromtimestamp(self._now()).date()
-        return catalogue.lineup(today, lang=self.lang, country=self._country(),
-                                languages=self._languages(), older=self._flag("older"))
+        lineup = catalogue.lineup(today, lang=self.lang, country=self._country(),
+                                  languages=self._languages(), older=self._flag("older"))
+        mine = list(self._own_films())
+        if mine:                                 # whatever the language and age: the user chose them
+            lineup[OWN] = mine
+        return lineup
+
+    def _own(self):
+        return self.settings.get("own") or DEFAULTS["own"]
+
+    def _own_films(self):
+        """The user's own films, by an id of their own."""
+        return {f"{o['item']}/{f['file']}": {**f, "item": o["item"], "by": o["by"], "year": o["year"], "own": True}
+                for o in self._own() for f in o["films"]}
+
+    def _info(self, film):
+        return catalogue.FILMS.get(film) or self._own_films()[film]
 
     # -- what is on ------------------------------------------------------------
 
     def _plan(self, channel, films, seconds):
         now = self._now()
-        return schedule.programme(channel, [(f, catalogue.FILMS[f]["seconds"]) for f in films], now, now + seconds)
+        return schedule.programme(channel, [(f, self._info(f)["seconds"]) for f in films], now, now + seconds)
 
     def _params(self, guide=False):
         """Everything the page needs to run by itself for AHEAD seconds."""
@@ -149,19 +170,20 @@ class ArchiveTVSkill(OVOSSkill):
             for when, film in self._plan(channel, shown, AHEAD):
                 if film not in number:
                     number[film] = len(films)
-                    films.append(self._film(film))
+                    films.append(self._film(film, texts["screen"]["own"]))
                 plan.append([when, number[film]])
             channels.append({"id": channel, "number": place, "name": texts["channels"][channel]["name"], "plan": plan})
         return {"channels": channels, "films": films, "channel": self._channel, "card": schedule.CARD,
                 "text": texts["screen"], "lang": self.lang, "subtitles": self._flag("subtitles"), "guide": guide,
                 "hour12": self.config_core.get("time_format", "full") == "half"}
 
-    @staticmethod
-    def _film(film):
-        f = catalogue.FILMS[film]
+    def _film(self, film, own_words):
+        f = self._info(film)
+        item = f.get("item", film)
         return {"title": f["title"], "year": f["year"], "by": f["by"], "mute": f.get("mute", False),
-                "licence": LICENCES[f["basis"]], "url": DOWNLOAD.format(film=film, file=quote(f["file"])),
-                "subtitles": READABLE.format(film=film, file=quote(f["subtitles"])) if "subtitles" in f else None}
+                "licence": own_words if f.get("own") else LICENCES[f["basis"]],
+                "url": DOWNLOAD.format(film=item, file=quote(f["file"])),
+                "subtitles": READABLE.format(film=item, file=quote(f["subtitles"])) if "subtitles" in f else None}
 
     # -- the television ----------------------------------------------------------
 
@@ -288,7 +310,7 @@ class ArchiveTVSkill(OVOSSkill):
     def handle_screen_channel(self, message):
         """Somebody changed the channel on the screen."""
         channel = (message.data or {}).get("channel")
-        if channel in catalogue.CHANNELS:
+        if channel in self._lineup():
             self._channel = channel
 
     def handle_screen_subtitles(self, message):
@@ -339,7 +361,7 @@ class ArchiveTVSkill(OVOSSkill):
         lineup = self._lineup()
         plan = self._plan(self._channel, lineup[self._channel], AHEAD)
         self._say("on_now", channel=self._texts()["channels"][self._channel]["name"],
-                  title=catalogue.FILMS[plan[0][1]]["title"], next=catalogue.FILMS[plan[1][1]]["title"])
+                  title=self._info(plan[0][1])["title"], next=self._info(plan[1][1])["title"])
 
     @intent_handler("list.intent")
     def handle_list(self, message):
@@ -382,7 +404,7 @@ class ArchiveTVSkill(OVOSSkill):
         texts = self._texts()["channels"]
         items = []
         for channel, films in self._lineup().items():
-            film = catalogue.FILMS[self._plan(channel, films, 1)[0][1]]
+            film = self._info(self._plan(channel, films, 1)[0][1])
             items.append({"id": channel, "name": texts[channel]["name"], "now": film["title"]})
         self.bus.emit(message.response({"items": items, "shown": self._channel if self._on else None}))
 
@@ -396,3 +418,45 @@ class ArchiveTVSkill(OVOSSkill):
 
     def handle_panel_hide(self, message):
         self.bus.emit(message.response({"hidden": self._turn_off()}))
+
+    def handle_panel_own(self, message):
+        """The items the user has added."""
+        self.bus.emit(message.response({"items": [
+            {"id": o["item"], "title": o["title"], "count": len(o["films"]),
+             "minutes": round(sum(f["seconds"] for f in o["films"]) / 60) or 1} for o in self._own()]}))
+
+    def handle_panel_own_add(self, message):
+        """A link from the user. They say themselves that they have looked at its licence."""
+        self.bus.emit(message.response(self._add_own(message.data or {})))
+
+    def _add_own(self, data):
+        item = own.item_of(data.get("link"))
+        if not item:
+            return {"error": "archive_tv.own_bad"}
+        if data.get("sure") is not True:
+            return {"error": "archive_tv.own_must"}
+        if self._local_only:
+            return {"error": "archive_tv.own_failed"}
+        try:
+            found = own.read(item, self._ask_archive(item))
+        except Exception as e:   # offline, or no answer
+            self.log.warning(f"no answer about {item}: {e}")
+            return {"error": "archive_tv.own_failed"}
+        if not found["films"]:
+            return {"error": "archive_tv.own_none"}
+        # a new list: changed in place, the settings would not see it
+        self._set("own", [o for o in self._own() if o["item"] != item] + [found])
+        return {"added": len(found["films"])}
+
+    @staticmethod
+    def _ask_archive(item):
+        import requests
+        answer = requests.get(own.METADATA.format(item=item), timeout=15)
+        answer.raise_for_status()
+        return answer.json()
+
+    def handle_panel_own_remove(self, message):
+        item = (message.data or {}).get("id")
+        left = [o for o in self._own() if o["item"] != item]
+        self.bus.emit(message.response({"removed": len(left) < len(self._own())}))
+        self._set("own", left)

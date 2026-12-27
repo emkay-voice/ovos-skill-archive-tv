@@ -13,5 +13,16 @@
  "archive_tv.subtitles": "Erakutsi azpitituluak",
  "archive_tv.subtitles_hint": "Makina batek egiten ditu, ingelesez. Nabigatzaile batzuek gailuan itzul ditzakete.",
  "archive_tv.older": "Erakutsi 12 urte ingurutik gorako filmak ere",
- "archive_tv.now": "Orain: {now}"
+ "archive_tv.now": "Orain: {now}",
+ "archive_tv.own": "Nire filmak",
+ "archive_tv.own_intro": "Gehitu zeure filmak eta serieak Internet Archivetik, eta beren kanala izango dute. Zerbait archive.org-en egoteak ez du esan nahi librea denik: edonork igo ditzake bideoak, eta inork ez du egiaztatzen jartzen duten lizentzia. Serie eta film ezagunak babestuta egon ohi dira, eta horregatik ez datoz berez. Zuk zeuk erabaki behar duzu bizi zaren lekuan ikus ditzakezun.",
+ "archive_tv.own_link": "Archive.org-eko helbidea",
+ "archive_tv.own_sure": "Lizentzia egiaztatu dut eta nire gain hartzen dut film hau gehitzeko ardura",
+ "archive_tv.own_add": "Gehitu",
+ "archive_tv.own_remove": "Kendu",
+ "archive_tv.own_count": "{count} bideo, {minutes} minutu",
+ "archive_tv.own_bad": "https://archive.org/details/… bezalako helbidea izan behar du.",
+ "archive_tv.own_must": "Lehenik esan lizentzia egiaztatu duzula.",
+ "archive_tv.own_none": "Ez dago nabigatzaile batek erreproduzi dezakeen bideorik.",
+ "archive_tv.own_failed": "Internet Archivek ez du orain erantzuten."
 }

@@ -90,6 +90,13 @@
     "el canal de navidad",
     "el canal navideño"
    ]
+  },
+  "own": {
+   "name": "Mis películas",
+   "names": [
+    "el canal de mis películas",
+    "mi propio canal"
+   ]
   }
  },
  "say": {
@@ -113,6 +120,7 @@
   "prev": "Canal anterior",
   "subs": "Subtítulos",
   "mute": "Quitar el sonido",
-  "listen": "Háblame"
+  "listen": "Háblame",
+  "own": "Añadida por ti"
  }
 }

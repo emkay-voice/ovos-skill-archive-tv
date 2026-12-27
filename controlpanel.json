@@ -1,6 +1,6 @@
 {
  "controlpanel": 1,
- "id": "archive_tv",
+ "id": "archive-tv",
  "title": "archive_tv.title",
  "group": "screen",
  "icon": "controlpanel.svg",
@@ -74,6 +74,45 @@
      "label": "archive_tv.older",
      "type": "checkbox",
      "default": false
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "archive_tv.own",
+   "text": "archive_tv.own_intro"
+  },
+  {
+   "type": "form",
+   "save": {
+    "send": "ovos.archive_tv.own.add",
+    "label": "archive_tv.own_add"
+   },
+   "fields": [
+    {
+     "name": "link",
+     "label": "archive_tv.own_link",
+     "type": "url",
+     "required": true
+    },
+    {
+     "name": "sure",
+     "label": "archive_tv.own_sure",
+     "type": "checkbox",
+     "default": false
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "query": "ovos.archive_tv.own.list",
+   "key": "id",
+   "title": "{title}",
+   "meta": "archive_tv.own_count",
+   "actions": [
+    {
+     "label": "archive_tv.own_remove",
+     "send": "ovos.archive_tv.own.remove"
     }
    ]
   }
