@@ -4,7 +4,7 @@ import datetime
 import pytest
 from conftest import NOON
 
-from ovos_skill_archive_tv import catalogue, schedule
+from ovos_tv_provider_archive import catalogue, schedule
 
 FILMS = [("a", 100), ("b", 200), ("c", 300), ("d", 400)]
 

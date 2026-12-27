@@ -99,28 +99,5 @@
    ]
   }
  },
- "say": {
-  "on_now": "Op {channel} is {title}. Daarna komt {next}.",
-  "list": "Deze zenders zijn er: {list}.",
-  "and": "en",
-  "not_now": "{channel} zendt nu niet uit.",
-  "local_only": "Ik blijf nu op dit apparaat, en Archief-tv haalt zijn films van internet.",
-  "subtitles_on": "De ondertiteling staat aan.",
-  "subtitles_off": "De ondertiteling staat uit.",
-  "my_language": "Oké, alleen films in jouw taal en films zonder woorden.",
-  "all_languages": "Oké, films in alle talen."
- },
- "screen": {
-  "source": "Uit het Internet Archive",
-  "cant": "Deze film kan nu niet worden opgehaald.",
-  "next": "Volgende zender",
-  "upnext": "Daarna",
-  "sound": "Tik voor geluid",
-  "guide": "Nu te zien",
-  "prev": "Vorige zender",
-  "subs": "Ondertiteling",
-  "mute": "Geluid uit",
-  "listen": "Praat met mij",
-  "own": "Door jou toegevoegd"
- }
+ "own": "Door jou toegevoegd"
 }

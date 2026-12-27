@@ -99,28 +99,5 @@
    ]
   }
  },
- "say": {
-  "on_now": "Auf {channel} läuft {title}. Danach kommt {next}.",
-  "list": "Diese Kanäle laufen: {list}.",
-  "and": "und",
-  "not_now": "{channel} läuft gerade nicht.",
-  "local_only": "Ich bleibe gerade auf diesem Gerät, und Archiv-TV holt seine Filme aus dem Internet.",
-  "subtitles_on": "Die Untertitel sind an.",
-  "subtitles_off": "Die Untertitel sind aus.",
-  "my_language": "Okay, nur Filme in deiner Sprache und Filme ohne Worte.",
-  "all_languages": "Okay, Filme in allen Sprachen."
- },
- "screen": {
-  "source": "Aus dem Internet Archive",
-  "cant": "Der Film lässt sich gerade nicht laden.",
-  "next": "Nächster Kanal",
-  "upnext": "Danach",
-  "sound": "Tippen für Ton",
-  "guide": "Das läuft jetzt",
-  "prev": "Vorheriger Kanal",
-  "subs": "Untertitel",
-  "mute": "Ton aus",
-  "listen": "Sprich mit mir",
-  "own": "Von dir hinzugefügt"
- }
+ "own": "Von dir hinzugefügt"
 }

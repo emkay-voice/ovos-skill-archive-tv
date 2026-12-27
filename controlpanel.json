@@ -1,103 +1,72 @@
 {
  "controlpanel": 1,
- "id": "archive-tv",
- "title": "archive_tv.title",
+ "id": "tv-archive",
+ "title": "tv_archive.title",
  "group": "screen",
  "icon": "controlpanel.svg",
- "bus": "ovos.archive_tv.",
+ "bus": "ovos.tv.archive.",
  "blocks": [
   {
    "type": "text",
-   "text": "archive_tv.intro"
-  },
-  {
-   "type": "list",
-   "heading": "archive_tv.channels",
-   "query": "ovos.archive_tv.channels",
-   "key": "id",
-   "title": "{name}",
-   "meta": "archive_tv.now",
-   "refresh": 30,
-   "actions": [
-    {
-     "label": "archive_tv.watch",
-     "send": "ovos.archive_tv.show",
-     "done": "archive_tv.shown"
-    }
-   ]
-  },
-  {
-   "type": "actions",
-   "actions": [
-    {
-     "label": "archive_tv.off",
-     "send": "ovos.archive_tv.hide"
-    }
-   ]
+   "text": "tv_archive.intro"
   },
   {
    "type": "form",
-   "heading": "archive_tv.settings",
+   "heading": "tv_archive.settings",
    "save": {
-    "settings": true
+    "send": "ovos.tv.archive.save"
    },
    "fields": [
     {
      "name": "languages",
-     "label": "archive_tv.languages",
+     "label": "tv_archive.languages",
      "type": "select",
      "default": "all",
      "options": [
       {
        "value": "all",
-       "label": "archive_tv.all"
+       "label": "tv_archive.all"
       },
       {
        "value": "mine",
-       "label": "archive_tv.mine"
+       "label": "tv_archive.mine"
       },
       {
        "value": "none",
-       "label": "archive_tv.none"
+       "label": "tv_archive.none"
       }
      ]
     },
     {
-     "name": "subtitles",
-     "label": "archive_tv.subtitles",
-     "type": "checkbox",
-     "default": true,
-     "hint": "archive_tv.subtitles_hint"
-    },
-    {
      "name": "older",
-     "label": "archive_tv.older",
+     "label": "tv_archive.older",
      "type": "checkbox",
      "default": false
     }
-   ]
+   ],
+   "query": "ovos.tv.archive.settings"
   },
   {
    "type": "text",
-   "heading": "archive_tv.own",
-   "text": "archive_tv.own_intro"
+   "heading": "tv_archive.own",
+   "text": "tv_archive.own_intro"
   },
   {
    "type": "form",
    "save": {
-    "send": "ovos.archive_tv.own.add",
-    "label": "archive_tv.own_add"
+    "send": "ovos.tv.archive.own.add",
+    "label": "tv_archive.own_add"
    },
    "fields": [
     {
      "name": "link",
-     "label": "archive_tv.own_link",
+     "label": "tv_archive.own_link",
      "type": "url",
      "required": true
     },
     {
      "name": "sure",
-     "label": "archive_tv.own_sure",
+     "label": "tv_archive.own_sure",
      "type": "checkbox",
      "default": false
     }
@@ -105,14 +74,14 @@
   },
   {
    "type": "list",
-   "query": "ovos.archive_tv.own.list",
+   "query": "ovos.tv.archive.own.list",
    "key": "id",
    "title": "{title}",
-   "meta": "archive_tv.own_count",
+   "meta": "tv_archive.own_count",
    "actions": [
     {
-     "label": "archive_tv.own_remove",
-     "send": "ovos.archive_tv.own.remove"
+     "label": "tv_archive.own_remove",
+     "send": "ovos.tv.archive.own.remove"
     }
    ]
   }
