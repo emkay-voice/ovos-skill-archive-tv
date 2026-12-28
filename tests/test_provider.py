@@ -1,7 +1,7 @@
 """What the television gets: channels, programmes and films by name."""
 import pytest
 from conftest import NOON, ask
-from ovos_skill_tv.provider import fits
+from ovos_media_provider_tv.provider import fits
 
 from ovos_tv_provider_archive import catalogue
 

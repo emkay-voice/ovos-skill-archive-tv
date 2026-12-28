@@ -2,8 +2,10 @@
 
 Old television with channels: cartoons, space, trains, silent comedy and the first films ever made,
 from the [Internet Archive](https://archive.org). You don't pick a film, you turn on a channel and see
-what is on. A provider for [ovos-skill-tv](https://github.com/emkay-voice/ovos-skill-tv), which is the television itself.
+what is on. A provider for [ovos-media-provider-tv](https://github.com/emkay-voice/ovos-media-provider-tv).
 Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS with a screen that shows web pages.
+
+"Play …" works with that alone. [ovos-skill-tv](https://github.com/emkay-voice/ovos-skill-tv) adds the rest of a television: "show …", "next channel", what is on, and other rooms.
 
 This is an alpha.
 
@@ -69,7 +71,7 @@ In the control panel (Archive TV):
 
 ## Without the control panel
 
-This provider's settings are in the television skill's file, `~/.config/mycroft/skills/ovos-skill-tv.emkay-voice/settings.json`,
+This provider's settings are in the television's file, `~/.config/mycroft/media_providers/tv.json`,
 under `providers` → `archive`:
 
 | Setting | Default | What it does |
@@ -90,11 +92,11 @@ For example, only films in your own language or without words:
 }
 ```
 
-OpenVoiceOS makes the file the first time the skill runs: add your lines inside its `{ }` and keep the rest. If there already is
+Make the file if it isn't there. If it is, add your lines inside its `{ }` and keep the rest. If there already is
 a `providers` part, put this provider's part inside it. Restart OpenVoiceOS afterwards.
 
-To turn the provider off, write its name in the skill's own `off`:
-[ovos-skill-tv](https://github.com/emkay-voice/ovos-skill-tv#without-the-control-panel).
+To turn the provider off, write its name in `off` in the same file:
+[ovos-media-provider-tv](https://github.com/emkay-voice/ovos-media-provider-tv#without-the-control-panel).
 
 ## Why the films are free
 

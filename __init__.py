@@ -12,7 +12,7 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-"""Old television for ovos-skill-tv, from the Internet Archive: cartoons, space, trains, the first films ever made.
+"""Old television for ovos-media-provider-tv, from the Internet Archive: cartoons, space, trains, the first films ever made.
 Each channel plays its films day and night, and what is on is worked out from the clock, so every device shows the
 same without a server. Only films we have chosen and that are free to show, and those the user adds. See README.md.
 """
@@ -25,7 +25,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 from ovos_bus_client.message import Message
-from ovos_skill_tv.provider import FILMS, Channel, Programme, TVProvider
+from ovos_media_provider_tv.provider import FILMS, Channel, Programme, TVProvider
 
 from . import catalogue, own, schedule
 
