@@ -67,6 +67,35 @@ In the control panel (Archive TV):
   not every minute of it, and left out those with racist caricatures that we found. They are still
   films from another time.
 
+## Without the control panel
+
+This provider's settings are in the television skill's file, `~/.config/mycroft/skills/ovos-skill-tv.emkay-voice/settings.json`,
+under `providers` → `archive`:
+
+| Setting | Default | What it does |
+|---|---|---|
+| `languages` | `"all"` | Films in these languages: `"all"`, `"mine"` (your language, and films without words) or `"none"` (only films without words) |
+| `older` | `false` | Also show films for about 12 years and up |
+| `own` | `[]` | Your own films, one entry for each item at archive.org: `{"item": …, "title": …, "by": …, "year": …, "films": [{"file": …, "title": …, "seconds": …}]}`. `item` is the last part of its address, and `file` an `.mp4` in it. You judge the licence yourself |
+
+For example, only films in your own language or without words:
+
+```json
+{
+  "providers": {
+    "archive": {
+      "languages": "mine"
+    }
+  }
+}
+```
+
+OpenVoiceOS makes the file the first time the skill runs: add your lines inside its `{ }` and keep the rest. If there already is
+a `providers` part, put this provider's part inside it. Restart OpenVoiceOS afterwards.
+
+To turn the provider off, write its name in the skill's own `off`:
+[ovos-skill-tv](https://github.com/emkay-voice/ovos-skill-tv#without-the-control-panel).
+
 ## Why the films are free
 
 Being on the Internet Archive doesn't make a film free: anyone can upload, and what the uploader
