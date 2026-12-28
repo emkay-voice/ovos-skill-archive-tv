@@ -1,0 +1,19 @@
+{
+ "skill_id": "ovos-tv-provider-archive.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-tv-provider-archive",
+ "package_name": "ovos-tv-provider-archive",
+ "pip_spec": "ovos-tv-provider-archive",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Arkiv-TV",
+ "description": "Gamle film, tegnefilm og stumfilm fra Internet Archive, valgt i hånden og frie at vise.",
+ "examples": [
+  "spil Big Buck Bunny"
+ ],
+ "tags": [
+  "emkay",
+  "television",
+  "tv guide"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-archive/main/icon.png"
+}
