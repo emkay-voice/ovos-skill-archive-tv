@@ -56,9 +56,10 @@ class ArchiveProvider(TVProvider):
         super().__init__(*args, **kwargs)
         self.lang, self.country = "en-US", ""
         self._heard, self._local_only = [], False
-        for name, handler in (("settings", self.panel_settings), ("save", self.panel_save), ("own.list", self.panel_own),
-                              ("own.add", self.panel_own_add), ("own.remove", self.panel_own_remove)):
-            self._hear(BUS + name, handler)
+        for name, handler in ((BUS + "settings", self.panel_settings), (BUS + "save", self.panel_save),
+                              (BUS + "own.list", self.panel_own), (BUS + "own.add", self.panel_own_add),
+                              (BUS + "own.remove", self.panel_own_remove)):
+            self._hear(name, handler)
         for name in ("ovos.local_only.changed", "ovos.local_only.status.response"):
             self._hear(name, self.handle_local_only)
 
